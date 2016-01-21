@@ -2,7 +2,7 @@ Created issues: #17 #18 #19 #20 #21 #23 #24
 
 Notation: B2[NB1] = Activity from perturbed mapping (B2 = Block 2) in B1's null space.
 
-### What we talk about:
+### What we talked about:
 
 * I note that even the dumbest model, always predicting null space activity is 0, does as good or better than our best current hypotheses. This is a good benchmark for performance. (Below, the dummy fit is model 2.)
 
