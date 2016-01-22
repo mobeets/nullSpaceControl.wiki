@@ -20,7 +20,7 @@ We're in some sense back to where Pete left things off: The habitual hypothesis 
 
 Compare the agreement between habitual and observed in Pete's view vs. my view, for example:
 
-![](images/stick_plots.png)
+![](images/stick_plot.png)
 ![](images/actual_vs_habitual.png)
 
 So visualization here is key to believing that the habitual here is not so bad.
