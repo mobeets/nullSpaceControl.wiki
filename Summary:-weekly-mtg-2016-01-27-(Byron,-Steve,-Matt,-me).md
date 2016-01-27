@@ -41,5 +41,6 @@ Q: What are the errors like for these conditions?
 
 ![](images/20160127/angErrorVsHabAcc.png)
 
-So it looks like in general, the better the monkey is at controlling the cursor, the less his null space activity resembles what it was in the intuitive block. In k=315 and k=0, where he's best, his null space activity is minimal, and low-dimensional, and so it deviates from what's expected by the habitual hypothesis.
+Above, the x-axis is mean angular error (error = difference between monkey's goal velocity and actual velocity) on _unfiltered_ data. The smaller this number, the more often the monkey meets his goal. (Note that normally we ignore all errors beyond 20 degs.)
 
+So it looks like in general, the better the monkey is at controlling the cursor, the less his null space activity resembles what it was in the intuitive block. In k=315 and k=0, where he's best, his null space activity is minimal, and low-dimensional, and so it deviates from what's expected by the habitual hypothesis.
