@@ -6,5 +6,4 @@
 4. look at all 4 datasets
 5. check covariance errors
 6. find minimum mean error, cov using cross-validation
-7. recreate DAP stick plot (#29)
-
+7. recreate DAP stick plot
