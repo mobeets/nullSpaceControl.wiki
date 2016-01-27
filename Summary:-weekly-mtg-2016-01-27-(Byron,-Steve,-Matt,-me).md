@@ -1,3 +1,5 @@
+First up, a bug in how I was selecting activity from B1 (incorrectly checking its thetas) led to habitual looking more like unconstrained. This is fixed now, and now habitual is way better than volitional!
+
 ### Tiny things
 
 * We present activity in space spanned by Nul(B2). Choosing different rotations of Nul(B2) preserves norms, so one Nul(B2) seems as good as any other.
