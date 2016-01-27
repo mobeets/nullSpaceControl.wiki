@@ -14,11 +14,11 @@
 
 ### Explorations
 
-* Rotations of Hab: Suppose the monkey is trying to generate k1 during B2. Hab says he takes z from B1 during similar k1, but what if instead he takes some rotated z from k1? zp = (10 x 10)(10 x 1). Note that the null activity we predict is zh = Nul(B2)'*zp. But what if instead of solving for R = (10 x 10), we solve for an Rp = (8 x 8) matrix such that zh = Nul(B2)'*Rp*z, so that zp ≈ Rp*z?
+* Rotations of Hab: Suppose the monkey is trying to generate k1 during B2. Hab says he takes z from B1 during similar k1, but what if instead he takes some rotated z from k1? zp = (10 x 10)(10 x 1). Note that the null activity we predict is zh = Nul(B2)'(zp). But what if instead of solving for R = (10 x 10), we solve for an Rp = (8 x 8) matrix such that zh = Nul(B2)'(Rp)z, so that zp ≈ Rp*z? Can cross-validate at trial level, and R has predictive power, but not totally sure about the interpretation.
 
 * In another session, Vol and Hab are very close, and both as good.
 
-* Vol = Hab + Nul(B2)'*(z in Row(B1))
+* Vol = Hab + Nul(B2)'(z in Row(B1))
 
 So the Hab is a subset of the Vol. The Vol will add corrections in the Rowspace of B1. So you can think of this as the monkey trying the same kinematics as B1 (Hab), and then correcting by moving through B1.
 
