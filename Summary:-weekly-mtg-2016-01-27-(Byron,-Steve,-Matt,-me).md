@@ -23,3 +23,8 @@
 So the Hab is a subset of the Vol. The Vol will add corrections in the Rowspace of B1. So you can think of this as the monkey trying the same kinematics as B1 (Hab), and then correcting by moving through B1.
 
 * plot with one panel per kinematics condition, null columns as x
+
+### To do
+
+* plot with one panel per kinematics condition, null columns as x
+* Can look at maximum variance axes of actual activity in Nul(B2)?
