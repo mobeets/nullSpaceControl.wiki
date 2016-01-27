@@ -10,7 +10,7 @@ First up, a bug in how I was selecting activity from B1 (incorrectly checking it
 
 - Can look at maximum variance axes of actual activity in Nul(B2)?
 
-![](images/20160127/habitual-svd.png)
+![](images/20160127/habitual-mean-svd.png)
 
 * Vol = (zp in Nul(B2)) + (zv in Row(B1) to correct). We asked last week:
 
@@ -40,3 +40,6 @@ Also, observed data for k=315 and k=0 is notably described by 1- or 2-d.
 Q: What are the errors like for these conditions?
 
 ![](images/20160127/angErrorVsHabAcc.png)
+
+So it looks like in general, the better the monkey is at controlling the cursor, the less his null space activity resembles what it was in the intuitive block. In k=315 and k=0, where he's best, his null space activity is minimal, and low-dimensional, and so it deviates from what's expected by the habitual hypothesis.
+
