@@ -7,3 +7,4 @@
 5. check covariance errors
 6. find minimum mean error, cov using cross-validation
 7. recreate DAP stick plot
+8. make comparison plot that shows all hypotheses as columns, null-space/kinematics as rows
