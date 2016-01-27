@@ -32,8 +32,8 @@ So the Hab is a subset of the Vol. The Vol will add corrections in the Rowspace 
 
 * plot with one panel per kinematics condition, null columns as x
 
-![](images/20160127/habitual-mean-kin.png)
 ![](images/20160127/volitional-mean-kin.png)
+![](images/20160127/habitual-mean-kin.png)
 
 You can see that Hab does a great job for all kinematics conds between about 90 and 270!
 Also, observed data for k=315 and k=0 is notably described by 1- or 2-d.
