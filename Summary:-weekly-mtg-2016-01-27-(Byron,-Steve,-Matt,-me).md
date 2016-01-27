@@ -26,7 +26,6 @@ So the Hab is a subset of the Vol. The Vol will add corrections in the Rowspace 
 
 * plot with one panel per kinematics condition, null columns as x
 
-### To do
-
-* plot with one panel per kinematics condition, null columns as x
-* Can look at maximum variance axes of actual activity in Nul(B2)?
+You can see that Hab does a great job for all kinematics conds between about 90 and 270!
+Also, observed data for k=315 and k=0 is notably described by 1- or 2-d.
+Q: What are the errors like for these conditions?
