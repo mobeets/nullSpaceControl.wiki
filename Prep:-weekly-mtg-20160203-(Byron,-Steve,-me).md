@@ -13,16 +13,14 @@
 Norms are preserved as long as you're just doing a rotation.
 Thus, can't stretch with S. Anyway, factors are now orthogonal and sorted by variance.
 
-### Hypothesis performance across days and monkeys
-
-[plots here]
-
 ### New volitional hypotheses
 
 * Standard
 * Standard, no precursor
 * FA w/ 2 PCs + baseline [e.g., RB = eye(2, 10)]
 * FA w/ 3-4 PCs + baseline [e.g., RB = eye(3, 10)]
+
+### Hypothesis performance across days and monkeys
 
 ![](images/20160203/errOfMeans.png)
 
