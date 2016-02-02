@@ -4,7 +4,7 @@
 
 * Covariance scores: habitual.
 
-[plot here]
+[plots here]
 
 ## Explorations
 
@@ -15,8 +15,9 @@
 Norms are preserved as long as you're just doing a rotation.
 Thus, can't stretch with S. Anyway, factors are now orthogonal and sorted by variance.
 
-
 ### Hypothesis performance across days and monkeys
+
+[plots here]
 
 ### New volitional hypotheses
 
@@ -24,6 +25,8 @@ Thus, can't stretch with S. Anyway, factors are now orthogonal and sorted by var
 * Standard, no precursor
 * FA, 2 PCs
 * FA, 3-4 PCs
+
+[plots here]
 
 ### Why does habitual fail?
 
