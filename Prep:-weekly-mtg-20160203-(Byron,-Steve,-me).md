@@ -29,7 +29,19 @@ Might consider finding CCA or Procrustes transformation.
 
 ### Hypothesis performance across days and monkeys
 
+`20120525`:
+![](images/20160203/20120525-errOfMeans.png)
+
+`20120601`:
+
 ![](images/20160203/errOfMeans.png)
+
+`20131125`:
+
+![](images/20160203/20131125-errOfMeans.png)
+
+`20131205`:
+![](images/20160203/20131205-errOfMeans.png)
 
 ### Why does habitual fail? aka norms with kinematics-dependence
 
