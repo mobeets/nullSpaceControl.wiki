@@ -20,6 +20,13 @@ Thus, can't stretch with S. Anyway, factors are now orthogonal and sorted by var
 * FA w/ 2 PCs + baseline [e.g., RB = eye(2, 10)]
 * FA w/ 3-4 PCs + baseline [e.g., RB = eye(3, 10)]
 
+Also, and SVD on latents (in null, row, or full) yields PCs with cursor-relevant interpretation. Thus, tried using RB of these first two axes. Performs about as well as the normal 2 PCs one.
+
+Might consider finding CCA or Procrustes transformation.
+
+![](images/20160203/Blk1-pcByTime.png)
+
+
 ### Hypothesis performance across days and monkeys
 
 ![](images/20160203/errOfMeans.png)
@@ -27,5 +34,3 @@ Thus, can't stretch with S. Anyway, factors are now orthogonal and sorted by var
 ### Why does habitual fail?
 
 ### Kinematics-dependent norms
-
-
