@@ -31,6 +31,15 @@ Might consider finding CCA or Procrustes transformation.
 
 ![](images/20160203/errOfMeans.png)
 
-### Why does habitual fail?
+### Why does habitual fail? aka norms with kinematics-dependence
 
-### Kinematics-dependent norms
+First for `20120525`: 
+
+![](images/20160203/20120525 - Blk1 in Blk2.png)
+![](images/20160203/20120525 - Blk2 in Blk2.png)
+
+Now for `20131125`:
+
+![](images/20160203/20131125 - Blk1 in Blk2.png)
+![](images/20160203/20131125 - Blk2 in Blk2.png)
+
