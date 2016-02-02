@@ -2,9 +2,7 @@
 
 * Minimum c-v score: basically 0.
 
-* Covariance scores: habitual.
-
-[plots here]
+* Covariance scores: unconstrained and habitual are the only ones even slightly on the mark. Finding a discrepancy between the figure in Pete's write-up, and what his code is actually generating. Will look into this...
 
 ## Explorations
 
@@ -23,10 +21,10 @@ Thus, can't stretch with S. Anyway, factors are now orthogonal and sorted by var
 
 * Standard
 * Standard, no precursor
-* FA, 2 PCs
-* FA, 3-4 PCs
+* FA w/ 2 PCs + baseline [e.g., RB = eye(2, 10)]
+* FA w/ 3-4 PCs + baseline [e.g., RB = eye(3, 10)]
 
-[plots here]
+![](images/20160203/errOfMeans.png)
 
 ### Why does habitual fail?
 
