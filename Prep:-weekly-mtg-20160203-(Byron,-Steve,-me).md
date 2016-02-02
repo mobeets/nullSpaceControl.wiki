@@ -2,9 +2,7 @@
 
 * Minimum c-v score: basically 0.
 
-* Covariance scores: habitual.
-
-[plot here]
+* Covariance scores: unconstrained and habitual are the only ones even slightly on the mark. Finding a discrepancy between the figure in Pete's write-up, and what his code is actually generating. Will look into this...
 
 ## Explorations
 
@@ -15,18 +13,24 @@
 Norms are preserved as long as you're just doing a rotation.
 Thus, can't stretch with S. Anyway, factors are now orthogonal and sorted by variance.
 
-
-### Hypothesis performance across days and monkeys
-
 ### New volitional hypotheses
 
 * Standard
 * Standard, no precursor
-* FA, 2 PCs
-* FA, 3-4 PCs
+* FA w/ 2 PCs + baseline [e.g., RB = eye(2, 10)]
+* FA w/ 3-4 PCs + baseline [e.g., RB = eye(3, 10)]
+
+Also, and SVD on latents (in null, row, or full) yields PCs with cursor-relevant interpretation. Thus, tried using RB of these first two axes. Performs about as well as the normal 2 PCs one.
+
+Might consider finding CCA or Procrustes transformation.
+
+![](images/20160203/Blk1-pcByTime.png)
+
+
+### Hypothesis performance across days and monkeys
+
+![](images/20160203/errOfMeans.png)
 
 ### Why does habitual fail?
 
 ### Kinematics-dependent norms
-
-
