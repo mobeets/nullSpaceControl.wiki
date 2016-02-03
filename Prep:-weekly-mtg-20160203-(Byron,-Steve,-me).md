@@ -55,3 +55,6 @@ Now for `20131125`:
 ![](images/20160203/20131125 - Blk1 in Blk2.png)
 ![](images/20160203/20131125 - Blk2 in Blk2.png)
 
+## To do
+
+* unitary matrix (V^TV = I): L' = (LV^T)(zV) - do norms change?
