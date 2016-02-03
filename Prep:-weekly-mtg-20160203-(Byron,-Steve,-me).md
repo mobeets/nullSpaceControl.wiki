@@ -57,6 +57,7 @@ Now for `20131125`:
 
 ## To do
 
+* what's going on with covariance (det = product of eigenvalues)
 * unitary matrix (V^TV = I): L' = (LV^T)(zV) - do norms change?
 * 8 kinematics conditions, for each one: performance hit, and learning. correlation with hypothesis performance? bin 1st and last third of data, e.g.
 
