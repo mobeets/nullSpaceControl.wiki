@@ -18,7 +18,7 @@ b. intuitive: percent of variance explained in one data set using the other's ei
 
 c. consistent with mean error metric: 0 means perfect match; also, "zero" model is baseline model (doing worse than "zero" means you might as well predict no covariance)
 
-![](images/20160210/covRatioNoAngErrFilter.png)
+![](images/20160210/covRatiosNoAngErrFilter.png)
 
 ### Results of filtering data
 
@@ -47,7 +47,9 @@ note that volitional is always best with anyAngErr + noMin, and in 3 out of 4 ca
 
 Here's the covariance scores, with no angErr filtering (note that volitional is bad here):
 
+![](images/20160210/covRatioNoAngErrFilter.png)
 ![](images/20160210/covRatiosNoAngErrFilter.png)
+
 ### Behavioral performance vs. hypothesis performance, for each kinematic condition across sessions
 
 [Coming soon.]
