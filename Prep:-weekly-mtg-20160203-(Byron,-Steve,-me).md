@@ -29,7 +29,19 @@ Might consider finding CCA or Procrustes transformation.
 
 ### Hypothesis performance across days and monkeys
 
+`20120525`:
+![](images/20160203/20120525-errOfMeans.png)
+
+`20120601`:
+
 ![](images/20160203/errOfMeans.png)
+
+`20131125`:
+
+![](images/20160203/20131125-errOfMeans.png)
+
+`20131205`:
+![](images/20160203/20131205-errOfMeans.png)
 
 ### Why does habitual fail? aka norms with kinematics-dependence
 
@@ -42,4 +54,10 @@ Now for `20131125`:
 
 ![](images/20160203/20131125 - Blk1 in Blk2.png)
 ![](images/20160203/20131125 - Blk2 in Blk2.png)
+
+## To do
+
+* what's going on with covariance (det = product of eigenvalues)
+* unitary matrix (V^TV = I): L' = (LV^T)(zV) - do norms change?
+* 8 kinematics conditions, for each one: performance hit, and learning. correlation with hypothesis performance? bin 1st and last third of data, e.g.
 
