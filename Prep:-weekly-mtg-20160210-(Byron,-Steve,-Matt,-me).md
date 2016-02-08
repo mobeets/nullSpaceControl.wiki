@@ -52,6 +52,8 @@ Here's the covariance scores, with no angErr filtering (note that volitional is 
 ![](images/20160210/covRatioNoAngErrFilter.png)
 ![](images/20160210/covRatiosNoAngErrFilter.png)
 
+The covariance scores don't appear to change on filtering.
+
 ### Behavioral performance vs. hypothesis performance, for each kinematic condition across sessions
 
 [Coming soon.]
