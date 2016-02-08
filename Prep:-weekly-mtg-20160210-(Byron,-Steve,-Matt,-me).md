@@ -13,7 +13,9 @@
 * I've found a new way of comparing covariance matrices.
 
 a. implementation: `sum((v11 - v21).^2 + (v12 - v22).^2)`, where `v21 = var(D2*U1)`
+
 b. intuitive: percent of variance explained in one data set using the other's eigenvectors
+
 c. consistent with mean error metric: 0 means perfect match
 
 [insert plot below]
