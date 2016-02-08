@@ -14,7 +14,7 @@
 
 a. implementation: `sum((v11 - v21).^2 + (v12 - v22).^2)`, where `v21 = var(D2*U1)`
 
-b. intuitive: percent of variance explained in one data set using the other's eigenvectors
+b. intuitive: percent of variance explained in one data set using the other's eigenvectors. if covariance matrices are the same, then a given eigenvector should explain the same amount of variance in both samples.
 
 c. consistent with mean error metric: 0 means perfect match
 
