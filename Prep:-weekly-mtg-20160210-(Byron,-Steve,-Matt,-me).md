@@ -50,6 +50,8 @@ Here's the covariance scores, with no angErr filtering (note that volitional is 
 ![](images/20160210/covRatioNoAngErrFilter.png)
 ![](images/20160210/covRatiosNoAngErrFilter.png)
 
+So above, we see that the habitual hypothesis predicts the orientation of the covariance very well. In shape, not so much, but still better than the zero model.
+
 ### Behavioral performance vs. hypothesis performance, for each kinematic condition across sessions
 
 [Coming soon.]
