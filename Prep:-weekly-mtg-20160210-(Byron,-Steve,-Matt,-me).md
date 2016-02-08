@@ -22,3 +22,25 @@ c. consistent with mean error metric: 0 means perfect match
 
 ### Results of filtering data
 
+The perturbation trials have a much broader range of angular error. So filtering both blocks at 20deg angular error might affect results--especially for hypotheses that predict similar null activity as in initial block.
+
+![](images/20160210/angErrorByTargLoc.png)
+
+And in turns out that removing the angular error filtering improves the volitional drastically! Making it suddenly very competitive with the habitual hypothesis:
+
+![](images/20160210/paramsResultsExample.png)
+
+Here's an image of how volitional improves:
+
+![](images/20160210/paramsResultsVolExample.png)
+
+You might think this is just because we're now including early trials, where the monkey might still be relying on the intuitive block's mapping. But in fact, these angular errors happen consistently throughout the perturbation block.
+
+![](images/20160210/angErrorByTrial.png)
+![](images/20160210/angErrorByTrialBothBlocks.png)
+
+The other two filters we'd been using are on the radius of the cursor relative to start position and target position. Here are the results of toggling these on and off, and fitting, across all four sessions:
+
+![](images/20160210/paramScores.png)
+
+note that volitional is always best with anyAngErr + noMin, and in 3 out of 4 cases this makes it better than the habitual hypothesis (in terms of error -- probably not in terms of cov).
