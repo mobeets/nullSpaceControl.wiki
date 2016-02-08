@@ -20,6 +20,8 @@ c. consistent with mean error metric: 0 means perfect match; also, "zero" model 
 
 ![](images/20160210/covRatiosNoAngErrFilter.png)
 
+So above, we see that the habitual hypothesis predicts the orientation of the covariance very well. In shape, not so much, but still better than the zero model.
+
 ### Results of filtering data
 
 The perturbation trials have a much broader range of angular error. So filtering both blocks at 20deg angular error might affect results--especially for hypotheses that predict similar null activity as in initial block.
@@ -49,8 +51,6 @@ Here's the covariance scores, with no angErr filtering (note that volitional is 
 
 ![](images/20160210/covRatioNoAngErrFilter.png)
 ![](images/20160210/covRatiosNoAngErrFilter.png)
-
-So above, we see that the habitual hypothesis predicts the orientation of the covariance very well. In shape, not so much, but still better than the zero model.
 
 ### Behavioral performance vs. hypothesis performance, for each kinematic condition across sessions
 
