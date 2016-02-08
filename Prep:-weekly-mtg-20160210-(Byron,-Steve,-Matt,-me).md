@@ -16,7 +16,7 @@ a. implementation: `sum((v11 - v21).^2 + (v12 - v22).^2)`, where `v21 = var(D2*U
 
 b. intuitive: percent of variance explained in one data set using the other's eigenvectors.
 
-c. consistent with mean error metric: 0 means perfect match
+c. consistent with mean error metric: 0 means perfect match; also, "zero" model is baseline model (doing worse than "zero" means you might as well predict no covariance)
 
 [insert plot below]
 
@@ -44,3 +44,8 @@ The other two filters we'd been using are on the radius of the cursor relative t
 ![](images/20160210/paramScores.png)
 
 note that volitional is always best with anyAngErr + noMin, and in 3 out of 4 cases this makes it better than the habitual hypothesis (in terms of error -- probably not in terms of cov).
+
+### Behavioral performance vs. hypothesis performance, for each kinematic condition across sessions
+
+[Coming soon.]
+
