@@ -44,3 +44,8 @@ The other two filters we'd been using are on the radius of the cursor relative t
 ![](images/20160210/paramScores.png)
 
 note that volitional is always best with anyAngErr + noMin, and in 3 out of 4 cases this makes it better than the habitual hypothesis (in terms of error -- probably not in terms of cov).
+
+### Behavioral performance vs. hypothesis performance, for each kinematic condition across sessions
+
+[Coming soon.]
+
