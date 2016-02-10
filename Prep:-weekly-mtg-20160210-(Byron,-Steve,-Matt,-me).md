@@ -68,3 +68,15 @@ But it doesn't hold for other days.
 
 ![](images/20160210/angErrorImproveBad.png)
 
+### Scaling down the volitional hypothesis makes it way better
+
+(I'm talking about the volitional using the first 2 FAs, by the way.)
+
+If I take the volitional component and divide it by, say, 5, then the volitional's variance gets way better, closer to the habitual's.
+
+In terms of mean error: 
+
+* If the volitional was already better than the habitual, this scale-down will make it slightly worse, but still better than the volitional.
+* If the volitional was worse than the habitual, the scale-down will make it better than _both_.
+
+In terms of variance, the variance will always improve drastically over the volitional, and sometimes even get better than the habitual.
