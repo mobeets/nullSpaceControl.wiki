@@ -25,6 +25,10 @@ Steve is opposed because it doesn't have an easy interpretation. As Byron puts i
 
 My claim/belief is that there's probably a way of viewing this mixture of mappings as some other mapping. Perhaps.
 
+Byron suggests that we add a maximum firing constraint with a 3-FA volitional, instead of the minimum norm solution. (But won't this yield solutions just on this boundary? We'll see.)
+
+In my view, the only way to correct the variance of the volitional's solutions is to give it axes that are more aligned with the true mapping. The factor-based row space is obviously a large enough angle from the true row space that in order to match the observed kinematics you've got to move into unreasonable regions along that axis.
+
 ### Covariance errors
 
 I mention the new way of assessing errors in covariance by describing how much variance of one dataset is explained by the eigenvectors of the other. Byron immediately agrees, mentioning how the covariance ratio (ratio of determinants) would say two covariances with different orientations are identical. So now we have a way of assessing goodness of shape- and orientation-similarity of the covariances we're predicting.
