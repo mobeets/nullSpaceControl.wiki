@@ -56,5 +56,15 @@ The covariance scores don't appear to change on filtering.
 
 ### Behavioral performance vs. hypothesis performance, for each kinematic condition across sessions
 
-[Coming soon.]
+Nothing I've looked at so far shows any correlation with how well a hypothesis fits.
+
+![](images/20160210/errorMetricsCorr.png)
+
+And then sometimes it looks like there's a match...
+
+![](images/20160210/angErrorImprove.png)
+
+But it doesn't hold for other days.
+
+![](images/20160210/angErrorImproveBad.png)
 
