@@ -1,10 +1,10 @@
 I show Matt the "snips" view of how null space activity is changing: From during the intuitive mapping, where it does affect the cursor (black dots), to the first 25% and 50% of trials of the perturbation (no line ends), finally to the last 25% of trials of the perturbation (colored dots):
 
-![](plots/20160216/snapsb1-20120601.png)
+![](images/20160216/snapsb1-20120601.png)
 
 More simply though, if you just view the perturbation null space activity over time (even starting later in trial count to allow for learning to supposedly be complete), it's clear that things are changing over time:
 
-![](plots/20160216/20120525.png)
+![](images/20160216/20120525.png)
 
 As Matt puts it, this is a broken assumption of our hypotheses. Learning is still occurring. So how to move forward? He proposes two options:
 
