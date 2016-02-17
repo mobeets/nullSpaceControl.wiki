@@ -1,9 +1,3 @@
-
-To do:
-
-- volitional with max: norms still too large??
-- filter out trials where null activity doesn't change?
-
 ## Main points
 
 ### Null activity changes over time
