@@ -16,6 +16,9 @@ Maybe null activity is somehow yolked to row activity, or to learning in general
 
 3. and also compare against each other, how much they move from early to late
 
+### New view of hypotheses
+
+The hypotheses make predictions about what activity should be moving _towards_. So find these points, and look for evidence of activity converging towards them.
 
 ## Two main problems
 
