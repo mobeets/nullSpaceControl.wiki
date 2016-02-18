@@ -59,3 +59,5 @@ Q: this hypothesis doesn't use the cursor-to-target goal to make predictions--is
 
 To do: Make a cartoon of all hypotheses in this view [see photo]
 
+![](images/20160216/model.JPG)
+
