@@ -1,0 +1,23 @@
+What I learned this week:
+
+1. Hypothesis that fits mean and cov via cross-validation are NOT actually that good.
+
+[image]
+
+2. Row and Nul activity are always very correlated. (No sign of consistent directionality of correlation change as trials go on.)
+
+[images]
+
+3. Cloud hypothesis is the best so far, both in mean and variance.
+
+[images]
+
+Sources of null activity:
+
+0. No learning. Even if monkey knows model, he may not care to change what he's doing (e.g., if perturbation is close enough to intuitive for a given angle that he decides he's good enough). LOOKS LIKE: Cloud.
+1. Any mis-estimate of the model on the monkey's part will create "unintentional" null activity. LOOKS LIKE: [None].
+2. Even if monkey knows model, he may not be able to separate Nul and Row. LOOKS LIKE: Vol, Cloud.
+3. Given no other constraints, he may choose some residual null activity. LOOKS LIKE: Baseline, Minimum.
+
+Note that ALL good hypotheses so far require draws from intuitive activity: Hab, Vol, Cloud.
+
