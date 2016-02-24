@@ -22,3 +22,5 @@ Sources of null activity:
 Note that ALL good hypotheses so far require draws from intuitive activity: Hab, Vol, Cloud.
 
 And no real way to tell the difference between _no learning_ and _yoking_.
+
+Idea: re-aiming hypothesis.
