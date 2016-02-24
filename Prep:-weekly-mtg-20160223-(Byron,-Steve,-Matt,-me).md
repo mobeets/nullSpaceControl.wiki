@@ -1,4 +1,4 @@
-What I learned this week:
+### What I learned this week
 
 1. Hypothesis that fits mean and cov via cross-validation are NOT actually that good.
 
@@ -12,7 +12,7 @@ What I learned this week:
 
 [images]
 
-Sources of null activity:
+### Sources of null activity
 
 0. __No learning__: Even if monkey knows model, he may not care to change what he's doing (e.g., if perturbation is close enough to intuitive for a given angle that he decides he's good enough). LOOKS LIKE: Cloud.
 1. __Model error__: Any mis-estimate of the model on the monkey's part will create "unintentional" null activity. LOOKS LIKE: [None].
@@ -23,4 +23,11 @@ Note that ALL good hypotheses so far require draws from intuitive activity: Hab,
 
 And no real way to tell the difference between _no learning_ and _yoking_.
 
-Idea: re-aiming hypothesis.
+### Re-aiming hypothesis
+
+Do a cloud fit, only sample from a rotated theta.
+Calculating the best rotation per kinematics angle ends up explaining why 20120601 does so well at intermediate angles, but bad on the 0, 315 cases: in those cases, it looks like the monkey is re-aiming!
+
+[image]
+
+
