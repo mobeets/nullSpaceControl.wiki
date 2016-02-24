@@ -16,8 +16,9 @@ Sources of null activity:
 
 0. __No learning__: Even if monkey knows model, he may not care to change what he's doing (e.g., if perturbation is close enough to intuitive for a given angle that he decides he's good enough). LOOKS LIKE: Cloud.
 1. __Model error__: Any mis-estimate of the model on the monkey's part will create "unintentional" null activity. LOOKS LIKE: [None].
-2. __Yolking__: Even if monkey knows model, he may not be able to separate Nul and Row. LOOKS LIKE: Vol, Cloud.
+2. __Yoking__: Even if monkey knows model, he may not be able to separate Nul and Row. LOOKS LIKE: Vol, Cloud.
 3. __Freedom__: Given no other constraints, he may choose some residual null activity. LOOKS LIKE: Baseline, Minimum.
 
 Note that ALL good hypotheses so far require draws from intuitive activity: Hab, Vol, Cloud.
 
+And no real way to tell the difference between _no learning_ and _yoking_.
