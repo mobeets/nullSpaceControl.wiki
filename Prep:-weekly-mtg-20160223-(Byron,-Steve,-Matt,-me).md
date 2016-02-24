@@ -1,14 +1,11 @@
 ### What I learned this week
 
 1. Hypothesis that fits mean and cov via cross-validation are NOT actually that good.
+2. Cloud hypothesis is the best so far, both in mean and variance.
 
 [image]
 
-2. Row and Nul activity are always very correlated. (No sign of consistent directionality of correlation change as trials go on.)
-
-[images]
-
-3. Cloud hypothesis is the best so far, both in mean and variance.
+3. Row and Nul activity are always very correlated. (No sign of consistent directionality of correlation change as trials go on.)
 
 [images]
 
