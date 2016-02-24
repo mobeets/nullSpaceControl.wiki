@@ -3,11 +3,13 @@
 1. Hypothesis that fits mean and cov via cross-validation are NOT actually that good.
 2. Cloud hypothesis is the best so far, both in mean and variance.
 
-[image]
+![](images/20160224/cv-mean.png)
 
 3. Row and Nul activity are always very correlated. (No sign of consistent directionality of correlation change as trials go on.)
 
-[images]
+![](images/20160224/nul-time.png)
+![](images/20160224/row-time.png)
+![](images/20160224/row-nul-corrs.png)
 
 ### Sources of null activity
 
@@ -25,6 +27,8 @@ And no real way to tell the difference between _no learning_ and _yoking_.
 Do a cloud fit, only sample from a rotated theta.
 Calculating the best rotation per kinematics angle ends up explaining why 20120601 does so well at intermediate angles, but bad on the 0, 315 cases: in those cases, it looks like the monkey is re-aiming!
 
-[image]
+![](images/20160224/rot-scores-all.png)
+![](images/20160224/rot-oneday.png)
+![](images/20160224/rot-scores.png)
 
 
