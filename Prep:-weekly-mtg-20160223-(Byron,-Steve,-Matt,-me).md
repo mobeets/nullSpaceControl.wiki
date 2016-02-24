@@ -1,6 +1,6 @@
 ### What I learned this week
 
-1. Cloud hypothesis is the best so far, both in mean and variance.
+1. Cloud hypothesis is the best so far, both in mean and variance. (Note: ignore "kinematics mean" below. It had a bug.)
 
 ![](images/20160224/cv-mean.png)
 
