@@ -49,3 +49,7 @@ now here's 20120601, by contrast:
 
 ![screen shot 2016-03-02 at 10 56 35 am](https://cloud.githubusercontent.com/assets/1677179/13465868/7715236e-e065-11e5-99cf-4aaad22112ec.png)
 ![screen shot 2016-03-02 at 10 56 31 am](https://cloud.githubusercontent.com/assets/1677179/13465871/78672c62-e065-11e5-8b56-11324d4c366e.png)
+
+Here's all the reaimings:
+
+![screen shot 2016-03-02 at 11 00 52 am](https://cloud.githubusercontent.com/assets/1677179/13466003/16d33e40-e066-11e5-86e8-ef899efb761f.png)
