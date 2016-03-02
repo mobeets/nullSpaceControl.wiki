@@ -17,8 +17,9 @@ Cloud-hab sometimes gets better for both covErrors (2/4), but not always.
 
 Fit a three-parameter saturating exponential to the cursor progress. The trial where learning is said to be saturated is the trial number where the fitted curve achieves 85% of its max. Anywhere where the start height was higher than the end height was ignored.
 
-![screen shot 2016-02-29 at 6 16 50 pm](https://cloud.githubusercontent.com/assets/1677179/13412478/7875358c-df11-11e5-8575-1ef491dff604.png)
-![screen shot 2016-02-29 at 6 21 17 pm](https://cloud.githubusercontent.com/assets/1677179/13412480/7b480474-df11-11e5-9848-8793bf47641d.png)
+![screen shot 2016-03-02 at 1 08 32 pm](https://cloud.githubusercontent.com/assets/1677179/13470017/f2ce5284-e077-11e5-8f65-8bbce0273f57.png)
+![screen shot 2016-03-02 at 1 07 28 pm](https://cloud.githubusercontent.com/assets/1677179/13470016/f2c9d902-e077-11e5-92d9-95ea0fb1062e.png)
+
 
 Note that for 20131205, cursor progress decreases over time because though the monkey successfully reorients the activity to point on average towards the target, the overall magnitude drops, so cursor progress goes down. so instead of cursor progress we could also look at cursor non-progress? (e.g., you want to minimize the projection onto the vector orthogonal to the target?)
 
