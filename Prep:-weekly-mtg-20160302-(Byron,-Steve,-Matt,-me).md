@@ -5,6 +5,8 @@ Fit a three-parameter saturating exponential to the cursor progress. The trial w
 ![screen shot 2016-02-29 at 6 16 50 pm](https://cloud.githubusercontent.com/assets/1677179/13412478/7875358c-df11-11e5-8575-1ef491dff604.png)
 ![screen shot 2016-02-29 at 6 21 17 pm](https://cloud.githubusercontent.com/assets/1677179/13412480/7b480474-df11-11e5-9848-8793bf47641d.png)
 
+Note that for 20131205, cursor progress decreases over time because though the monkey successfully reorients the activity to point on average towards the target, the overall magnitude drops, so cursor progress goes down. so instead of cursor progress we could also look at cursor non-progress? (e.g., you want to minimize the projection onto the vector orthogonal to the target?)
+
 Where the shuffle starts were set before:
 
 each block starts from trial 1
