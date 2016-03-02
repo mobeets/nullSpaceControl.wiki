@@ -1,3 +1,18 @@
+
+### Hypothesis performance with high vs. low angular error
+
+Compared all hypotheses using trials where abs(angError) < 40 vs. abs(angError) > 40
+In this case, EVERYTHING gets worse across the board except Vol's mean error goes down.
+
+If instead you use 20 as your cut-off:
+
+Fitting to high angular errors gives all hypothesis lower mean error. (more trials?)
+Kinematics-mean always gets better for both covErrors.
+Vol always gets worse for both covErrors.
+Habitual's covOrient sometimes gets slightly better (2/4), but not always.
+Cloud-hab sometimes gets better for both covErrors (2/4), but not always.
+
+
 ### Behavioral asymptote
 
 Fit a three-parameter saturating exponential to the cursor progress. The trial where learning is said to be saturated is the trial number where the fitted curve achieves 85% of its max. Anywhere where the start height was higher than the end height was ignored.
@@ -17,19 +32,6 @@ second number is end of block
 20120601: 193 940
 20131125: 95 405
 20131205: 125 460
-
-### Hypothesis performance with high vs. low angular error
-
-Compared all hypotheses using trials where abs(angError) < 40 vs. abs(angError) > 40
-In this case, EVERYTHING gets worse across the board except Vol's mean error goes down.
-
-If instead you use 20 as your cut-off:
-
-Fitting to high angular errors gives all hypothesis lower mean error. (more trials?)
-Kinematics-mean always gets better for both covErrors.
-Vol always gets worse for both covErrors.
-Habitual's covOrient sometimes gets slightly better (2/4), but not always.
-Cloud-hab sometimes gets better for both covErrors (2/4), but not always.
 
 ### Correlation in changes in activity
 
