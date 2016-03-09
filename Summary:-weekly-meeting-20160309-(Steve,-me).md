@@ -7,6 +7,7 @@ list of idiosyncratic behavior by day
 
 handling incorrect trials for non-correct metrics
 
+read: http://www.jneurosci.org/content/36/4/1056.full.pdf
 
 
 NEXT STEPS:
