@@ -32,6 +32,8 @@ And sometimes they get worse:
 ![20120525-](https://cloud.githubusercontent.com/assets/1677179/13750400/aced38a8-e9db-11e5-8116-71f6f1ce4a1c.png)
 ![screen shot 2016-03-14 at 11 48 55 am](https://cloud.githubusercontent.com/assets/1677179/13750405/af7efeda-e9db-11e5-8d2f-8dd1b5aa8845.png)
 
+Also, note that cloud-hab and usually habitual also are better than kinematics mean in predicting intuitive block activity. So the worse-and-worse activity is indicative of a different hypothesis becoming _more_ true, while for sessions like 20120709 it's as if it's resuming being the best hypothesis.
+
 ## Neural metrics over time
 
 * CCA
