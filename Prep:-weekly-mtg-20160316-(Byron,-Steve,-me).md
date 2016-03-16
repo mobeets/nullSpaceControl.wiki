@@ -37,4 +37,16 @@ And sometimes they get worse:
 * CCA
 * proportion YR of YN+YR
 
+Most look more like this: The norm(YR) increases, norm(YN) stays roughly the same, and the CCA increases slightly.
+
+![20120709-](https://cloud.githubusercontent.com/assets/1677179/13816755/042f49a4-eb66-11e5-8f21-946da3e604f5.png)
+![20120709-cca](https://cloud.githubusercontent.com/assets/1677179/13816756/04407a1c-eb66-11e5-878a-9e8c5c19b902.png)
+
+20120525 is kinda weird.
+
+
+![20120525-](https://cloud.githubusercontent.com/assets/1677179/13816708/d56623fe-eb65-11e5-8bd6-5328773c26c1.png)
+![20120525-cca](https://cloud.githubusercontent.com/assets/1677179/13816709/d56818ee-eb65-11e5-896d-130f79837557.png)
+
+
 
