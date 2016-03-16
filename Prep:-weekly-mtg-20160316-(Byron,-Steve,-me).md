@@ -34,7 +34,9 @@ And sometimes they get worse:
 
 Also, note that cloud-hab and usually habitual also are better than kinematics mean in predicting intuitive block activity. So the worse-and-worse activity is indicative of a different hypothesis becoming _more_ true, while for sessions like 20120709 it's as if it's resuming being the best hypothesis.
 
-So for 20131125, for example, this one also gets worse with time for cloud hab. BUT! If you instead do the rotated cloud hypothesis, this model gets better over time, suggesting this hypothesis is becoming more true.
+So for 20131125, for example, this one also gets worse with time for cloud hab. BUT! If you instead do the rotated cloud hypothesis, this model stays the same over time, and is a better hyp.
+
+![screen shot 2016-03-16 at 12 20 10 pm](https://cloud.githubusercontent.com/assets/1677179/13819873/762b0ad8-eb71-11e5-9a2e-8d22ba901577.png)
 
 ## Neural metrics over time
 
