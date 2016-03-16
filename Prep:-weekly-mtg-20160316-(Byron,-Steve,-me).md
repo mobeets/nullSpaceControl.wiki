@@ -3,7 +3,15 @@
 * plots of thresholds for all metrics
 * mostly the same threshold times as Pete had...
 * all Jeffy
-* interesting correlation of metric thresholds plot...
+
+dtsGood = {'20120709', '20120601', '20120331', '20120327', '20120308', '20120525'};
+
+Dates were chosen based on there being asymptotes in either trial_length or cursor progress for either all or all but one targetAngle condition. Also, there must be a global asymptote. (Note that no sessions from 2013, monkey 2, met these conditions.)
+
+![screen shot 2016-03-10 at 11 41 43 am](https://cloud.githubusercontent.com/assets/1677179/13676785/3277ba72-e6b5-11e5-9443-f65e64bbd359.png)
+![screen shot 2016-03-10 at 11 42 21 am](https://cloud.githubusercontent.com/assets/1677179/13676783/3276d404-e6b5-11e5-84e7-20214cb10d04.png)
+
+
 
 ### Progress vs. trial length
 
