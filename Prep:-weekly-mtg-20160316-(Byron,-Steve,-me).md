@@ -38,6 +38,11 @@ So for 20131125, for example, this one also gets worse with time for cloud hab. 
 
 ![screen shot 2016-03-16 at 12 20 10 pm](https://cloud.githubusercontent.com/assets/1677179/13819873/762b0ad8-eb71-11e5-9a2e-8d22ba901577.png)
 
+Note how initially, no rotation is the best model, but with time, the -45 model becomes the best.
+
+![screen shot 2016-03-16 at 12 26 27 pm](https://cloud.githubusercontent.com/assets/1677179/13820117/583aaf6e-eb72-11e5-830b-021cf7690d83.png)
+
+
 ## Neural metrics over time
 
 * CCA
