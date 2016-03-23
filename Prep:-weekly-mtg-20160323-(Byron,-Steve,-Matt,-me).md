@@ -7,7 +7,9 @@ simulations:
 
 ime
 
-- outperforming cursor errors in intuitive block (cursor: 2.3996 vs. ime: 1.0605)
+- outperforming cursor errors in intuitive block
+- mild hypothesis improvement?
 
-![screen shot 2016-03-23 at 10 26 57 am](https://cloud.githubusercontent.com/assets/1677179/13992215/a19d6faa-f0f1-11e5-8243-be7bb53ac1e0.png)
+![screen shot 2016-03-23 at 12 21 47 pm](https://cloud.githubusercontent.com/assets/1677179/13992370/36946654-f0f2-11e5-804e-9af1dd732d75.png)
 
+![screen shot 2016-03-23 at 12 24 20 pm](https://cloud.githubusercontent.com/assets/1677179/13992366/3209ba76-f0f2-11e5-85e8-1f55d210eecc.png)
