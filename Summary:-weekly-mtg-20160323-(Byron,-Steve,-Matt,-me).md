@@ -1,3 +1,8 @@
+## Discussed
+
+* hypothesis scores under IME model
+    - they help me find a bug where I was multiplying by 0.045 instead of dividing
+* simulations: we realize that our hypothesis predictions _are_ already simulations, so we could just score the match of one hypothesis's predictions using another hypothesis's predictions
 
 ## To do
 
