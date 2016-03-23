@@ -3,7 +3,11 @@ bug for within-trial alignment: bug for volitional, minimum, baseline (but not s
 simulations:
 
 - latents to spikes to latents: `U = Lz + diag(ph)/L'` instead of `U = Lz`
-- ...
+- roughly, it seems that adding noise to latents make the covErrorShape better, but the covErrorOrient worse.
+
+![screen shot 2016-03-23 at 12 36 15 pm](https://cloud.githubusercontent.com/assets/1677179/13992801/da5cb9c0-f0f3-11e5-94c7-21c8aafa5892.png)
+![screen shot 2016-03-23 at 12 36 01 pm](https://cloud.githubusercontent.com/assets/1677179/13992800/da15dcd0-f0f3-11e5-9eb5-e8b25a7d0bb5.png)
+
 
 ime
 
