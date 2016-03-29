@@ -25,6 +25,10 @@ I'll discuss each of these in turn...
 
 ### 1. Dependence on theta
 
+(Colored by thetaGrp)
+
+![screen shot 2016-03-29 at 3 37 40 pm](https://cloud.githubusercontent.com/assets/1677179/14121139/315c3d84-f5c4-11e5-982d-30eb8ae9ab4d.png)
+
 ### 2. Dependence on row space activity
 
 ### 3. Correlations amongst the [8x1] vectors
