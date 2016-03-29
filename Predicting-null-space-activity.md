@@ -11,7 +11,7 @@ Outputs:
 
 * YB2 [nt2 x 8] - null space latent activity during perturbation block
 
-## Approaches
+## Perspectives
 
 So basically the intuitive block serves as our training data, and the perturbation block as our testing data. But we get additional information: the row space activity.
 
@@ -41,3 +41,5 @@ These appear to be somewhat different in different blocks, but still:
 
 ![screen shot 2016-03-29 at 3 58 53 pm](https://cloud.githubusercontent.com/assets/1677179/14121861/2c69e774-f5c7-11e5-9034-7e71468dab1e.png)
 ![screen shot 2016-03-29 at 3 58 39 pm](https://cloud.githubusercontent.com/assets/1677179/14121863/2c6b7fbc-f5c7-11e5-9453-cdf840e45384.png)
+
+## Approaches
