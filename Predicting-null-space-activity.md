@@ -33,3 +33,7 @@ Perturbation null space activity projected into space with maximal correlation w
 
 ### 3. Correlations amongst the [8x1] vectors
 
+These appear to be somewhat different in different blocks, but still:
+
+![screen shot 2016-03-29 at 3 53 54 pm](https://cloud.githubusercontent.com/assets/1677179/14121690/7fcdae60-f5c6-11e5-9e27-92c58cc04831.png)
+![screen shot 2016-03-29 at 3 53 45 pm](https://cloud.githubusercontent.com/assets/1677179/14121691/7fd2530c-f5c6-11e5-8603-87881e03f154.png)
