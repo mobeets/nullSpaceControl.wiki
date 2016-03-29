@@ -31,9 +31,13 @@ Perturbation null space activity projected into space with maximal correlation w
 
 ### 2. Dependence on row space activity
 
+![screen shot 2016-03-29 at 3 57 35 pm](https://cloud.githubusercontent.com/assets/1677179/14121860/2c66c90e-f5c7-11e5-9f40-e591043d7f9a.png)
+![screen shot 2016-03-29 at 3 57 49 pm](https://cloud.githubusercontent.com/assets/1677179/14121862/2c6a7e50-f5c7-11e5-9fac-f7787f653ffb.png)
+
+
 ### 3. Correlations amongst the [8x1] vectors
 
 These appear to be somewhat different in different blocks, but still:
 
-![screen shot 2016-03-29 at 3 53 54 pm](https://cloud.githubusercontent.com/assets/1677179/14121690/7fcdae60-f5c6-11e5-9e27-92c58cc04831.png)
-![screen shot 2016-03-29 at 3 53 45 pm](https://cloud.githubusercontent.com/assets/1677179/14121691/7fd2530c-f5c6-11e5-8603-87881e03f154.png)
+![screen shot 2016-03-29 at 3 58 53 pm](https://cloud.githubusercontent.com/assets/1677179/14121861/2c69e774-f5c7-11e5-9034-7e71468dab1e.png)
+![screen shot 2016-03-29 at 3 58 39 pm](https://cloud.githubusercontent.com/assets/1677179/14121863/2c6b7fbc-f5c7-11e5-9453-cdf840e45384.png)
