@@ -4,7 +4,7 @@
 
 ### IME plots
 
-* compare to normal decoder
+* compare to normal decoder: for two days, very similar observed null activity
 
 ### DataHigh
 
