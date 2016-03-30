@@ -14,6 +14,12 @@
 
 (Note: reveals difference between otherwise-similar hab and cloud-hab hypotheses.)
 
+![screen shot 2016-03-28 at 2 35 57 pm](https://cloud.githubusercontent.com/assets/1677179/14086295/67bc1214-f4f2-11e5-99d3-5b8a6b9a452b.png)
+
+![screen shot 2016-03-28 at 2 37 12 pm](https://cloud.githubusercontent.com/assets/1677179/14086322/923d8d2e-f4f2-11e5-8f4a-1457e14941a8.png)
+
+(cov shapes along with true)
+
 ### Learning and Error
 
 * implemented Patrick's learning metrics: Lbest, Lmax, lrn (not yet validated)
