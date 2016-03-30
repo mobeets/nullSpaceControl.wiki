@@ -1,15 +1,3 @@
-### Behavior, error, and CCA over time
-
-* plots
-
-### IME plots
-
-* compare to normal decoder: for two days, very similar observed null activity
-
-### DataHigh
-
-* comparing distributions
-
 ### Errors by cursor-to-target angle
 
 (Note: reveals difference between otherwise-similar hab and cloud-hab hypotheses.)
@@ -41,3 +29,24 @@ rsq =
 where 1st col = rsq, 3rd col = p-val of F-test
 
 and the trends are the same for habitual and cloud-hab
+
+
+### IME plots
+
+* compare to normal decoder: for two days, very similar observed null activity
+
+First shown them `hypsByTrials` and how the ones that increase with time are the same ones that in the right plot below (the non-IME model scores) have higher mean errors.
+
+![screen shot 2016-03-30 at 11 39 48 am](https://cloud.githubusercontent.com/assets/1677179/14148090/22bebe7a-f66c-11e5-93ec-3301395e22f5.png)
+
+Now show them `hypsByTrials_ime` and how the better score also results in errors not going up as much over time.
+
+![screen shot 2016-03-30 at 11 39 32 am](https://cloud.githubusercontent.com/assets/1677179/14148091/22c331bc-f66c-11e5-9664-a0d5440e136f.png)
+
+### DataHigh
+
+* comparing distributions
+
+### Behavior, error, and CCA over time
+
+* plots
