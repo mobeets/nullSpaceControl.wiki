@@ -22,7 +22,7 @@ Here's my current approach:
 2. Fit a model that now predicts the 2nd column, given the row activity and the 1st column. And so on...
 3. Now just use this model to predict null space columns in the perturbation block.
 
-Note that this doesn't use thetas at all, and yet it looks pretty good! Not only that, but there's no sampling either: The variability comes solely from the row space.
+Note that this doesn't use thetas at all, and yet it looks pretty good! Not only that, but there's no sampling either: The variability comes solely from the row space activity.
 
 ![screen shot 2016-03-30 at 12 46 47 pm](https://cloud.githubusercontent.com/assets/1677179/14150115/8047876c-f675-11e5-9240-bfababee14e6.png)
 
