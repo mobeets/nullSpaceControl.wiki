@@ -14,6 +14,19 @@ Sources of information about 8-d null space activity:
 
 ![screen shot 2016-03-30 at 11 53 48 am](https://cloud.githubusercontent.com/assets/1677179/14148615/2d2bc31a-f66e-11e5-9a6d-56ee47247694.png)
 
+Note: We can actually drop all but three dimensions to maintain most of the hypotheses' scores (using the SVD from intuitive activity in the perturbation block). Only covErrorOrient seems even slightly affected, and then only minorly.
+
+Here's my current approach:
+
+1. Fit a model on the intuitive data in the perturbation null space that predicts the 1st column of null space activity given the two columns of row space activity.
+2. Fit a model that now predicts the 2nd column, given the row activity and the 1st column. And so on...
+3. Now just use this model to predict null space columns in the perturbation block.
+
+Note that this doesn't use thetas at all, and yet it looks pretty good!
+
+![screen shot 2016-03-30 at 12 39 03 pm](https://cloud.githubusercontent.com/assets/1677179/14149900/689804e4-f674-11e5-833e-10d4902ce562.png)
+
+Also, I've clearly been ignoring the raw cloud hypothesis for some reason? (This one also doesn't use thetas.)
 
 ### Errors by cursor-to-target angle
 
