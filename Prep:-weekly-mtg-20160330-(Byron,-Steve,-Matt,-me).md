@@ -14,11 +14,12 @@
 
 (Note: reveals difference between otherwise-similar hab and cloud-hab hypotheses.)
 
-![screen shot 2016-03-28 at 2 35 57 pm](https://cloud.githubusercontent.com/assets/1677179/14086295/67bc1214-f4f2-11e5-99d3-5b8a6b9a452b.png)
+![20120525-errorbykin](https://cloud.githubusercontent.com/assets/1677179/14147716/a28570b0-f66a-11e5-9bdf-9643d60a6859.png)
+![20120601-errorbykin](https://cloud.githubusercontent.com/assets/1677179/14147717/a29a6b6e-f66a-11e5-81d0-e117edb11d79.png)
+![20120709-errorbykin](https://cloud.githubusercontent.com/assets/1677179/14147720/a2b58fa2-f66a-11e5-9d83-146c8a30fa7e.png)
+![20131125-errorbykin](https://cloud.githubusercontent.com/assets/1677179/14147718/a2a9b5f6-f66a-11e5-82ae-5618d58b9cfc.png)
+![20131205-errorbykin](https://cloud.githubusercontent.com/assets/1677179/14147719/a2ad08e6-f66a-11e5-819d-ffd58a62d850.png)
 
-![screen shot 2016-03-28 at 2 37 12 pm](https://cloud.githubusercontent.com/assets/1677179/14086322/923d8d2e-f4f2-11e5-8f4a-1457e14941a8.png)
-
-(cov shapes along with true)
 
 ### Learning and Error
 
