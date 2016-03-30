@@ -24,7 +24,7 @@ Here's my current approach:
 
 Note that this doesn't use thetas at all, and yet it looks pretty good!
 
-![screen shot 2016-03-30 at 12 39 03 pm](https://cloud.githubusercontent.com/assets/1677179/14149900/689804e4-f674-11e5-833e-10d4902ce562.png)
+![screen shot 2016-03-30 at 12 46 47 pm](https://cloud.githubusercontent.com/assets/1677179/14150115/8047876c-f675-11e5-9240-bfababee14e6.png)
 
 Also, I've clearly been ignoring the raw cloud hypothesis for some reason? (This one also doesn't use thetas.)
 
