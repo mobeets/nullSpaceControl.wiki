@@ -1,14 +1,16 @@
 ### New hypothesis
 
-1. Dependence on theta
+Sources of information about 8-d null space activity:
+
+* Dependence on theta
 
 ![screen shot 2016-03-30 at 11 57 10 am](https://cloud.githubusercontent.com/assets/1677179/14148714/92be5878-f66e-11e5-9b21-0d2c4cb8c18e.png)
 
-2. Dependence on row space activity
+* Dependence on row space activity
 
 ![screen shot 2016-03-30 at 11 54 19 am](https://cloud.githubusercontent.com/assets/1677179/14148614/2d29f3dc-f66e-11e5-931c-3d5e7cb7db9f.png)
 
-3. Correlations amongst the [8x1] vectors
+* Correlations amongst the [8x1] vectors
 
 ![screen shot 2016-03-30 at 11 53 48 am](https://cloud.githubusercontent.com/assets/1677179/14148615/2d2bc31a-f66e-11e5-9a6d-56ee47247694.png)
 
