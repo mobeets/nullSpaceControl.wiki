@@ -21,7 +21,8 @@ Intuitively, then, there are three sources of information to predict each [8x1] 
 2. Dependence on row space activity
 3. Correlations amongst the [8x1] vectors.
 
-I'll discuss each of these in turn...
+I'll discuss each of these in turn..
+(Figures from `plot.highLevelCorrelations`.)
 
 ### 1. Dependence on theta
 
