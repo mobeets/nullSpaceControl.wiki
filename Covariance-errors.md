@@ -17,6 +17,10 @@ Below, `v_i12` is the variance in sample 1 explained by the ith eigenvector of s
 
 ![screen shot 2016-04-04 at 11 24 10 am](https://cloud.githubusercontent.com/assets/1677179/14252993/c57627c2-fa57-11e5-813b-228da5d5504a.png)
 
+## Units
+
+S1 can be normalized by the worst case scenario, which is when each data set has one axis of variance, and these axes are orthogonal. `S1_max = 4*(sum(var(D1))^2 + sum(var(D2))^2)`. So you can normalize S1, S2, and S3 by this value to scale between 0 and 1.
+
 ## Examples
 
 ![screen shot 2016-04-04 at 11 25 10 am](https://cloud.githubusercontent.com/assets/1677179/14253029/e4925392-fa57-11e5-8e70-7d5f185551f2.png)
