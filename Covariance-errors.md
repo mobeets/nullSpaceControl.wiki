@@ -1,7 +1,6 @@
 `S1 = S2 + S3`
-
-`S2` = error in covariance orientation
-`S3` = error in covariance shape
+* `S2` = error in covariance orientation
+* `S3` = error in covariance shape
 
 Below, `v_i12` is the variance in sample 1 explained by the ith eigenvector of sample 2.
 
