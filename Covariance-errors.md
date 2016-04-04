@@ -7,9 +7,9 @@ Given: two samples `D1`, `D2`. We would like to find an error metric for the dif
 
 ## High-level
 
-S1 (total): eigenvector from one sample should explain same amount of variance in both samples.
-S2 (orientation): one sample should be explained just as well by its ith eigenvector as by the other sample's ith eigenvector.
-S3 (shape): one sample should be as explained by its ith eigenvector as the other sample is explained by its ith eigenvector.
+* S1 (total): eigenvector from one sample should explain same amount of variance in both samples.
+* S2 (orientation): one sample should be explained just as well by its ith eigenvector as by the other sample's ith eigenvector.
+* S3 (shape): one sample should be as explained by its ith eigenvector as the other sample is explained by its ith eigenvector.
 
 ## Low-level
 
