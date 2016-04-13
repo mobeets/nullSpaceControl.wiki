@@ -11,13 +11,13 @@ So under IME decoder (and not under the true decoder), we see that changes in th
 ![screen shot 2016-04-13 at 12 00 30 pm](https://cloud.githubusercontent.com/assets/1677179/14500311/8919abb8-016f-11e6-9a85-af703ff07aa1.png)
 ![screen shot 2016-04-13 at 11 59 31 am](https://cloud.githubusercontent.com/assets/1677179/14500308/8917705a-016f-11e6-9861-4145e8a20c1c.png)
 
-question: how can we relate changes in row space to changes in behavior? more change in row space means more learning, maybe?
-question: do row space pdfs change? (they're just 2d, so I can view them in whole)
+* question: how can we relate changes in row space to changes in behavior? more change in row space means more learning, maybe?
+* question: do row space pdfs change? (they're just 2d, so I can view them in whole)
 
 Then we went through my cartoons.
 
-next week: smarter bounds control (don't just bound predictions by the marginal bounds)
-next week: mean shift hypothesis (sample from points in intuitive cloud that match the mean row space activity of the current aiming angle)
-next week: pair cartoons with evidence for/against for each hypothesis
-future-direction: SfN abstract (if we convince ourselves we have enough convincing results in the next few weeks)
-future-direction: sample all points instead of just one for each hypothesis
+* next week: smarter bounds control (don't just bound predictions by the marginal bounds)
+* next week: mean shift hypothesis (sample from points in intuitive cloud that match the mean row space activity of the current aiming angle)
+* next week: pair cartoons with evidence for/against for each hypothesis
+* future-direction: SfN abstract (if we convince ourselves we have enough convincing results in the next few weeks)
+* future-direction: sample all points instead of just one for each hypothesis
