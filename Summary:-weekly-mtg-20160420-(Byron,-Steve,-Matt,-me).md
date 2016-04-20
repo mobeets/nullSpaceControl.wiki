@@ -1,4 +1,14 @@
+### What we discussed
 
+* we go through my hypothesis cartoons, and they give advice on making them clearer
+* I show my best evidence for/against various hypotheses: minimum/baseline/unconstrained are out, the others are close
+
+## The plan
+
+* will definitely shoot for an SfN abstract
+* aim to have manuscript written by mid-summer, submitted by fall
+
+### To do
 
 second panel for cartoons of cursor
 
