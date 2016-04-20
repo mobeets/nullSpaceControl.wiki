@@ -1,12 +1,11 @@
+![screen shot 2016-04-20 at 10 42 02 am](https://cloud.githubusercontent.com/assets/1677179/14678643/90ff2ec8-06e4-11e6-8ad8-3922b5b01d26.png)
+
 Source: ["A simple procedure for the comparison of covariance matrices"](http://bmcevolbiol.biomedcentral.com/articles/10.1186/1471-2148-12-222)
 Given: two samples `D1`, `D2`. We would like to find an error metric for the difference between `cov(D1)` and `cov(D2)`.
 
 `S1 = S2 + S3`
 * `S2` = error in covariance orientation
 * `S3` = error in covariance shape
-
-![screen shot 2016-04-20 at 10 42 02 am](https://cloud.githubusercontent.com/assets/1677179/14678643/90ff2ec8-06e4-11e6-8ad8-3922b5b01d26.png)
-
 
 ## High-level
 
