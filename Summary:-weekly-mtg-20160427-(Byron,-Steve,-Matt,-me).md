@@ -13,7 +13,12 @@
 
 no reason that null should depend on motor or sensory parts of the task
 
-not all activity is possible, must be possible in the network. other than that, is it 1) no further constraints, 2) energetic constraints, and 3) task-dependent.
+we know that not all activity is possible, that predictions must be possible in the network. other than that, is it
+
+1. no further constraints
+2. energetic constraints, or
+3. task-dependent
+
 
 task demands vs. behavioral output
 (cursor-target angle vs. row space)
