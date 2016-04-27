@@ -2,10 +2,10 @@
 
 ## General hypotheses
 
-1. uncontrolled [network constraints]
+1. uncontrolled (network constraints)
     minimum intervention: todorov 2002, liu & todorov 2007, scott 2004 or so
-2. minimum energy [network + energetic constraints]
-3. task-driven [network + task constraints]
+2. minimum energy (network + energetic constraints)
+3. task-driven (network + task constraints)
     (constrained by sensory/motor covariates)
     habitual: derugy & loeb jneurosci "habitual rather than optimal control"
 
