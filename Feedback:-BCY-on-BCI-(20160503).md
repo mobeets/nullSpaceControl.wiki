@@ -2,6 +2,7 @@ Poster/presentation only:
 - Ask the viewer: What would you expect the distribution of null space activity to be? (Force an answer, so the results don’t in the end seem “obvious.”)
 - Intuitive mapping activity → “empirical distribution observed during a different experiment.”
 - Start with motivations of hypotheses--not the implementation cartoons.
+- Unconstrained cartoon is not clear. There are easier pictures to motivate this.
 - New name for “cloud”
 - Null space tuning curves should include error bars, or box-and-whiskers.
 - Errors in mean and cov should include error bars.
@@ -9,7 +10,7 @@ Poster/presentation only:
 - It’s confusing that there are two “8”s: number of cursor-target bins, and number of null space dimensions.
 - Units for null space activity are in spikes/timestep (45 msec).
 - In intro, foreshadow that there is one hypothesis that does really well, otherwise it’s too much to take in without knowing that it will pay off.
--  Indirect neurons are all in null space, but this isn’t about that.
+- Indirect neurons are all in null space, but this isn’t about that.
 
 Abstract only:
 - Doesn’t read like there’s an actual concrete result--can’t visualize the main figure from reading what we have. [Aaron, Stephen]
