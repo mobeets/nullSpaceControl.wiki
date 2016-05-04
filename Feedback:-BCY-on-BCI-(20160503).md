@@ -29,3 +29,6 @@ Questions:
 - Are null and row space actually orthogonal? PPCA doesn’t necessarily do orthogonal axes. [Byron]
 - What if you look at washout period? Does he return to what he was doing before, or still restrict himself to what was working in both previous blocks? [Alan]
 - Fit baseline and minimum hypotheses to predict intuitive block, since they don’t use the actual data. This will provide evidence that these are just bad hypotheses--that it has nothing to do with the two mappings framework that we’re evaluating the others in.
+- Would things change over days? E.g., a long-term WMP.
+- Would these findings hold for an OMP?
+
