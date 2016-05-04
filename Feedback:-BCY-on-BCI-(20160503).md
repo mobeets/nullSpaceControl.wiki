@@ -2,7 +2,7 @@ Poster/presentation only:
 - Ask the viewer: What would you expect the distribution of null space activity to be? (Force an answer, so the results don’t in the end seem “obvious.”)
 - Intuitive mapping activity → “empirical distribution observed during a different experiment.”
 - Start with motivations of hypotheses--not the implementation cartoons.
-- Unconstrained cartoon is not clear. There are easier pictures to motivate this.
+- Unconstrained cartoon is not clear. There are easier pictures to motivate this. (Generally, it's the whole "projecting" thing I think that could be made clearer by making the row/null axes the standard cartesian ones, so it's clear you're just looking at the marginal distribution.)
 - New name for “cloud”
 - Null space tuning curves should include error bars, or box-and-whiskers.
 - Errors in mean and cov should include error bars.
