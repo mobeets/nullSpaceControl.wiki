@@ -17,9 +17,9 @@ Abstract only:
 
 General comments:
 - Motivations for hypotheses:
-- Unconstrained: optimal control theory
-- Minimal energy use: muscle movement studies (Fagg)
-- Habitual: minimum intervention
+    - Unconstrained: optimal control theory
+    - Minimal energy use: muscle movement studies (Fagg)
+    - Habitual: minimum intervention
 - “Output potent” instead of “row space activity” [Aaron]
 - Results in terms of a “null space activity tuning curve” will be a more efficient way of explaining how we’ve assessed these hypotheses. [Emily]
 - “Habitual + minimum intervention” instead of “task-dependent” [Will]
