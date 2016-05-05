@@ -13,5 +13,4 @@
 
 * Description: Do what you did before.
 * TBD: Habitual in terms of behavior? Sensory context? Or in terms of "things that would work before that still work"? Or both?
-
-Examples: Habitual, Pruning
+* Examples: Habitual, Pruning
