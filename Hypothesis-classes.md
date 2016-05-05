@@ -1,21 +1,17 @@
 #### Minimal energy
 
-Description: Keep unnecessary activity as close to baseline or zero spikes as possible.
-
-Examples: Minimal, Baseline
+* Description: Keep unnecessary activity as close to baseline or zero spikes as possible.
+* Examples: Minimal, Baseline
 
 #### Minimal intervention
 
-Description: Don't change anything that doesn't result in errors.
-
-Symptoms: "Sampled points are _corrected_ using the true [or any] mapping."
-
-Examples: Unconstrained, Habitual, Volitional
+* Description: Don't change anything that doesn't result in errors.
+* Symptoms: "Sampled points are _corrected_ using the true [or any] mapping."
+* Examples: Unconstrained, Habitual, Volitional
 
 #### Habitual
 
-Description: Do what you did before.
-
-TBD: Habitual in terms of behavior? Sensory context? Or in terms of "things that would work before that still work"? Or both?
+* Description: Do what you did before.
+* TBD: Habitual in terms of behavior? Sensory context? Or in terms of "things that would work before that still work"? Or both?
 
 Examples: Habitual, Pruning
