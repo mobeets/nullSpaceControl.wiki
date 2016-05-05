@@ -26,3 +26,5 @@ learning allows us to dissociate hypotheses
 main result is about distribution of null space activity
 
 manner in which redundancy is handled at the neural level may be different than the way it's handled at the level of the muscles
+
+
