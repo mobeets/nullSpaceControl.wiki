@@ -1,3 +1,15 @@
+### Discussed
+
+First, Byron asks me what are the things we need to do in order to publish. I list two things:
+
+1. fit hypotheses using IME.
+2. differentiate results of hypotheses within the habitual class (i.e., habitual vs. pruning)
+
+We mostly discuss IME.
+
+Next, we discuss ways of evaluating the hypotheses without involving learning, or two mappings. Steve comes up with idea of fitting activity from some targets and using it to predict activity for different targets. This could test unconstrained, which is great, because now we'll have a way of testing all non-habitual hypotheses in ways that don't involve two mappings.
+
+### Notes
 
 updates IME will make:
 - cursor-target relationship
