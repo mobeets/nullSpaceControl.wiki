@@ -15,6 +15,12 @@ For all dates, no real change in errors! Kinda cool.
 
 ### Perturbation predicting intuitive
 
+changes:
+* for means: ordering mostly preserved, except for 20120709 habitual is better than pruning
+* for means: pruning/habitual becomes _less_ better than zero/unconstrained
+* for cov: unconstrained usually gets better (all but 20131205), and sometimes is actually the lowest (20120525, 20120601)
+
+![screen shot 2016-05-17 at 11 23 45 am](https://cloud.githubusercontent.com/assets/1677179/15328479/01a19a78-1c23-11e6-94ca-57901465e5aa.png)
 
 
 ### Histograms of marginals
