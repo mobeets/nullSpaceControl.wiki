@@ -44,8 +44,9 @@ For example:
 
 Cloud becomes one of the best hypotheses--other hyps stay the same (mean shift becomes less good).
 
-![screen shot 2016-05-17 at 12 10 08 pm](https://cloud.githubusercontent.com/assets/1677179/15366796/0537aa20-1cf4-11e6-93a8-e925520e073a.png)
-![screen shot 2016-05-17 at 12 16 05 pm](https://cloud.githubusercontent.com/assets/1677179/15366797/05389ff2-1cf4-11e6-9dc1-5e041d4b6c19.png)
+![screen shot 2016-05-18 at 12 46 12 pm](https://cloud.githubusercontent.com/assets/1677179/15367480/3a885668-1cf7-11e6-827d-e2e84fa734b5.png)
+![screen shot 2016-05-18 at 12 46 04 pm](https://cloud.githubusercontent.com/assets/1677179/15367495/51b184cc-1cf7-11e6-98b0-f302bd2f9790.png)
+
 
 #### IME fits
 
