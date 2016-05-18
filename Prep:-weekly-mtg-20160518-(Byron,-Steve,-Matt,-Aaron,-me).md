@@ -1,4 +1,4 @@
-To show:
+
 ### Fit unconstrained using pairs of targets
 
 so say:
@@ -12,6 +12,10 @@ Example:
 ![screen shot 2016-05-12 at 2 52 16 pm](https://cloud.githubusercontent.com/assets/1677179/15226599/621275b0-1851-11e6-99b0-65ee42f1cf27.png)
 
 For all dates, no real change in errors! Kinda cool.
+
+### Perturbation predicting intuitive
+
+
 
 ### Histograms of marginals
 
@@ -28,7 +32,10 @@ see `plots/ime` for all figs. here's an example:
 
 #### IME fit on latents just adds a constant offset to angular errors.
 
+ratio of mean(abs(ang_errors)) = range of 1.25 - 1.75
+difference of mean(abs(ang_errors)) = range of 0.3 - 0.45
 
+so basically it's a 25-75% addition to the errors, but still better than true decoder
 
 #### IME makes perturbation null space activity the same size as intuitive activity.
 
