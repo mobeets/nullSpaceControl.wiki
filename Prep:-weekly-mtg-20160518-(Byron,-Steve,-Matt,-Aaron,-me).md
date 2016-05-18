@@ -1,4 +1,17 @@
 To show:
+### Fit unconstrained using pairs of targets
+
+so say:
+* 0,180 to fit 90,270
+* 90,270 to fit 0,180
+* 45,225 to fit 135,315
+* 135,315 to fit 45,225
+
+Example:
+
+![screen shot 2016-05-12 at 2 52 16 pm](https://cloud.githubusercontent.com/assets/1677179/15226599/621275b0-1851-11e6-99b0-65ee42f1cf27.png)
+
+For all dates, no real change in errors! Kinda cool.
 
 ### Histograms of marginals
 
