@@ -40,6 +40,13 @@ For example:
 
 ### IME
 
+#### hypothesis errors
+
+Cloud becomes one of the best hypotheses--other hyps stay the same (mean shift becomes less good).
+
+![screen shot 2016-05-17 at 12 10 08 pm](https://cloud.githubusercontent.com/assets/1677179/15366796/0537aa20-1cf4-11e6-93a8-e925520e073a.png)
+![screen shot 2016-05-17 at 12 16 05 pm](https://cloud.githubusercontent.com/assets/1677179/15366797/05389ff2-1cf4-11e6-9dc1-5e041d4b6c19.png)
+
 #### IME fits
 
 see `plots/ime` for all figs. here's an example:
