@@ -1,3 +1,9 @@
+## Questions
+
+* should we continue fitting by thetaGrps?
+* is optimizing tuning parameters by date cheating?
+
+## Completed
 
 ### Fit unconstrained using pairs of targets
 
@@ -24,6 +30,11 @@ For example of cov getting better, see below (top row is normal, bottom row is f
 
 ![screen shot 2016-05-17 at 11 23 45 am](https://cloud.githubusercontent.com/assets/1677179/15328479/01a19a78-1c23-11e6-94ca-57901465e5aa.png)
 
+### Resampling when null space activity out of bounds
+
+For example:
+
+![screen shot 2016-05-18 at 10 24 23 am](https://cloud.githubusercontent.com/assets/1677179/15364952/66d2ce16-1cec-11e6-9599-5b720ffa95fb.png)
 
 ### Histograms of marginals
 
