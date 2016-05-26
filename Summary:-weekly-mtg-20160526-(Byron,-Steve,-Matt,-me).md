@@ -10,19 +10,19 @@
 
 ### histograms
 
-no bins = zero error
-infinite bins = timepoint by timepoint error?
-unconstrained may be lowest because it has a larger sample size
-add in a c-v histogram, not c-v hypothesis
-find way of picking bin size (maybe to do with sampling from c-v estimating the true latents)
-- has to get better and then get worse, so pick that max
-- use 90% to fit
-- maybe separately for each null space dimension? maybe not
+* no bins = zero error
+* infinite bins = timepoint by timepoint error?
+* unconstrained may be lowest because it has a larger sample size
+* add in a c-v histogram, not c-v hypothesis
+* find way of picking bin size (maybe to do with sampling from c-v estimating the true latents)
+    - has to get better and then get worse, so pick that max
+    - use 90% to fit
+    - maybe separately for each null space dimension? maybe not
 
 
 ### ime
 
-split trials randomly
-error bars
-verify cursor and target size
-(for more info: Patrick's other paper in supplemental info)
+* split trials randomly
+* error bars
+* verify cursor and target size
+    - (for more info: Patrick's other paper in supplemental info)
