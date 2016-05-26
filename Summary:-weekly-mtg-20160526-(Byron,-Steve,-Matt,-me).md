@@ -7,3 +7,22 @@
 * __IME c-v scores__: For Blk1, improvement is less than it were before, but still an improvement. See summary plots [here](https://github.com/mobeets/nullSpaceControl/issues/166); more in `plots/imeCv`.
 
 ## Meeting
+
+### histograms
+
+no bins = zero error
+infinite bins = timepoint by timepoint error?
+unconstrained may be lowest because it has a larger sample size
+add in a c-v histogram, not c-v hypothesis
+find way of picking bin size (maybe to do with sampling from c-v estimating the true latents)
+- has to get better and then get worse, so pick that max
+- use 90% to fit
+- maybe separately for each null space dimension? maybe not
+
+
+### ime
+
+split trials randomly
+error bars
+verify cursor and target size
+(for more info: Patrick's other paper in supplemental info)
