@@ -1,4 +1,4 @@
-## This week
+## Prep
 
 ### A better cloud hypothesis
 
@@ -33,3 +33,18 @@ I've tried one thing to try to distinguish them (see issue [#184](https://github
 
 3. __Distinguishing between sensory context/goals and actual decoder activity__: Comparing habitual/pruning hypotheses being fit on thetaGrps vs thetaActualGrps shows that fitting on thetaGrps yields lower error (see issue [#183](https://github.com/mobeets/nullSpaceControl/issues/183)). So it's sensory goals that's better.
 
+## Summary
+
+My laptop died and so we had the meeting without me being able to show any plots. Our discussion got a bit messy, but I realized that I kinda changed a lot at once, and somewhere along the line the results seemed to change: the cloud hypothesis is one of the best now!
+
+Here's what changed:
+* no IME --> IME
+* to find error of hypotheses, splitting by cursor-target angle --> splitting by actual cursor velocity (i.e., behavior)
+* to find error of hypotheses, use 8 bins of the above splits --> use 16 bins
+* cloud hypothesis now chooses the closest point in terms of row space activity instead of sampling from _nearby_ points in terms of row space activity
+
+The next-to-last point didn't change any results. But for the others, things do change and it's unclear how all of these combine.
+
+For example, I know that without IME, the second point makes a difference, but I'm not sure about with IME. And without the new cloud, IME vs. no IME didn't make a difference, but the new cloud does change with and without IME! So I just need to cover all of these cases.
+
+Also Byron mentions how maybe we can fit joint distributions in 3d null space, either by taking PCA, or just by choosing randomly 3 dims out of the 8.
