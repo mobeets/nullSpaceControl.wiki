@@ -31,5 +31,5 @@ I've tried one thing to try to distinguish them (see issue [#184](https://github
 
 2. I found a way of __choosing a bin size for the marginal histograms__. They follow the mean error on each day exactly (in terms of ordering of hyps). See `plots/allNew3/comphisterr` for plots. Because of this consistency it's probably again okay to stay with a mean and variance assessment, and we can mention that we get consistent results when measuring marginal histograms.
 
-3. Distinguishing between sensory context/goals and actual decoder activity: Comparing habitual/pruning hypotheses being fit on thetaGrps vs thetaActualGrps shows that fitting on thetaGrps yields lower error (see issue [#183](https://github.com/mobeets/nullSpaceControl/issues/183)). So it's sensory goals that's better.
+3. __Distinguishing between sensory context/goals and actual decoder activity__: Comparing habitual/pruning hypotheses being fit on thetaGrps vs thetaActualGrps shows that fitting on thetaGrps yields lower error (see issue [#183](https://github.com/mobeets/nullSpaceControl/issues/183)). So it's sensory goals that's better.
 
