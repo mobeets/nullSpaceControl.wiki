@@ -8,12 +8,8 @@ Just to review, two things I think needing resolving before we can start a paper
 
 ### 1. Hypotheses with and without IME
 
-See `plots/allNew/compMean` for comparisons of hypothesis errors in mean with (` copy.png`) and without (`.png`) IME. As you can see, IME changes the relative ordering for all dates except for 20120709, in which case under IME habitual is the best hypothesis. On all other dates, pruning is the best and unconstrained the worst on all sessions.
-
-I think this warrants _not_ using IME for the paper--for the sake of simplicity in methods--with us mentioning that accounting for the monkey's estimate of the decoder does not change our results.
+See `plots/allNew3/compare` for comparisons of hypothesis errors in mean without (` copy.png`) and with (`.png`) IME. As you can see, IME preserves the relative ordering for all dates except for 20120709, in which case under IME habitual is the best hypothesis, and then on 20120525 and 20120601 when cloud alone improves relative to the others. On all other dates, pruning is basically the best and unconstrained the worst on all sessions.
 
 ### 2. Habitual vs. pruning vs. cloud
 
-To be determined...
-
-
+In the course of trying to choose the best tuning parameter for the cloud hypothesis, I realized that just taking the _closest_ point in terms of row space (for both cloud and pruning) does just as good (pruning, except for on 20120709 when the covariance error gets slightly higher) or better (cloud) as the parameters I was using before. This made cloud a very competitive hypothesis for most dates.
