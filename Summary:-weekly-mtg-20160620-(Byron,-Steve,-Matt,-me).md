@@ -22,6 +22,9 @@ The below plots are normalized to the highest and lowest scores for ease of comp
 Now lights are thetas, darks are thetaActuals.
 
 so light-red is Sfn abstract results, with dark-blue being current results.
+red = noIME, blue = yesIme
+
+Note that without IME (red), changing to thetaActuals greatly improves cloud hyps relative to others, so that for 20120709, and both 2013 dates, cloud is now one of the best. for 20120601 it is as good as habitual, and for 20120525 it's beat by hab and prune but it's as good as mean-shifts.
 
 ![blueyime_lightthetas](https://cloud.githubusercontent.com/assets/1677179/16200217/6b6ee43e-36da-11e6-9fa0-bda202c04126.png)
 
