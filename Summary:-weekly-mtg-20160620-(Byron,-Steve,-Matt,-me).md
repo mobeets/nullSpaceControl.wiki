@@ -40,6 +40,9 @@ normalized:
 raw:
 ![screen shot 2016-06-20 at 11 35 49 am](https://cloud.githubusercontent.com/assets/1677179/16200395/2795756a-36db-11e6-9487-d8c5a4e67784.png)
 
+or, just sfn (light red) vs. changing to thetaActuals (dark red):
+![screen shot 2016-06-20 at 11 37 59 am](https://cloud.githubusercontent.com/assets/1677179/16200475/7bc2ed70-36db-11e6-8803-17a94dca528d.png)
+
 
 ## Fitting 2d KDEs
 
