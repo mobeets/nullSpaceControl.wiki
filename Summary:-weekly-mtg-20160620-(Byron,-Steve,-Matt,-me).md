@@ -11,6 +11,8 @@ The below plots are normalized to the highest and lowest scores for ease of comp
 
 ### (1, 2, 3): Using IME, No more bounds correction, and New cloud hyp (aka cloud-1, or cloud)
 
+![blueyime_lightwbnds](https://cloud.githubusercontent.com/assets/1677179/16197858/a4b2da38-36d1-11e6-8513-de08c6ff080f.png)
+
 2) First off note that light and dark colors represent with or without bounds correction. These have no real effect on the orderings of scores.
 
 1) Next, red is noIME, blue is yesIME. Adding IME seems to improve cloud relative to others the most, and the others very little.
