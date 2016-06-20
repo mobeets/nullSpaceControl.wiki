@@ -2,11 +2,31 @@
 
 Multiple things have changed since the SfN abstract:
 
-- using IME
-- scoring with thetaActuals, not thetas
-- no longer correcting bounds based on factor values
-- cloud hypothesis now uses closest point, rather than sampling from set of near points
+1. using IME
+2. no longer correcting bounds based on factor values
+3. cloud hypothesis now uses closest point, rather than sampling from set of near points
+4. scoring with thetaActuals, not thetas
 
+The below plots are normalized to the highest and lowest scores for ease of comparison in terms of these things changing the orderings of hypotheses.
+
+### (1, 2, 3): Using IME, No more bounds correction, and New cloud hyp (aka cloud-1, or cloud)
+
+2) First off note that light and dark colors represent with or without bounds correction. These have no real effect on the orderings of scores.
+
+1) Next, red is noIME, blue is yesIME. Adding IME seems to improve cloud relative to others the most, and the others very little.
+
+3) Finally, note the slope between cloud-1 and cloud-og to see how with IME, cloud-1 is much better than cloud.
+
+### 4. Scoring with thetaActuals, not thetas
+
+Now lights are thetas, darks are thetaActuals.
+
+so light-red is Sfn abstract results, with dark-blue being current results.
+
+![blueyime_lightthetas](https://cloud.githubusercontent.com/assets/1677179/16200217/6b6ee43e-36da-11e6-9fa0-bda202c04126.png)
+
+
+![blueyime_lightwbnds](https://cloud.githubusercontent.com/assets/1677179/16197858/a4b2da38-36d1-11e6-8513-de08c6ff080f.png)
 ## Fitting 2d KDEs
 
 __tl;dr__: null space activity is low-dimensional, and errors in joint KDEs (fit to 2d PCA projection matches) for the most part match the overall shape of mean error.
