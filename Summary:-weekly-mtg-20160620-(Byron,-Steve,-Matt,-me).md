@@ -30,8 +30,17 @@ Note that without IME (red), changing to thetaActuals greatly improves cloud hyp
 
 ![blueyime_lightthetas](https://cloud.githubusercontent.com/assets/1677179/16200217/6b6ee43e-36da-11e6-9fa0-bda202c04126.png)
 
+### Summary of Sfn vs now:
 
-![blueyime_lightwbnds](https://cloud.githubusercontent.com/assets/1677179/16197858/a4b2da38-36d1-11e6-8513-de08c6ff080f.png)
+to summarize Sfn (red) vs. current (blue),
+
+normalized:
+![screen shot 2016-06-20 at 11 34 59 am](https://cloud.githubusercontent.com/assets/1677179/16200375/0fdf876c-36db-11e6-9131-3f8f72556075.png)
+
+raw:
+![screen shot 2016-06-20 at 11 35 49 am](https://cloud.githubusercontent.com/assets/1677179/16200395/2795756a-36db-11e6-9487-d8c5a4e67784.png)
+
+
 ## Fitting 2d KDEs
 
 __tl;dr__: null space activity is low-dimensional, and errors in joint KDEs (fit to 2d PCA projection matches) for the most part match the overall shape of mean error.
