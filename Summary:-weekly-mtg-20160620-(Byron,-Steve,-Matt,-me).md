@@ -1,3 +1,5 @@
+# Prep
+
 ## Main changes
 
 Multiple things have changed since the SfN abstract:
@@ -66,3 +68,25 @@ Still to do:
 
 results appear to be _mostly_ consistent across null space columns
 
+# Summary
+
+## To do
+
+__IME:__
+- fit 2-fold, treat as 2 different exps (i.e., fit on one half, predict other half, and vice versa)
+- scramble in null space, re-run IME (only dog-ear--don't actually do this)
+
+__plot marginals__
+- show hists; use minimal smoothing
+- plots of best day for each monkey, 8 bins, 8 cols
+- one of data and best two hyps
+- one of data and energy hyp
+
+__look into places where hyps make different predictions__
+- does one do consistently better than the other?
+- or just focus on how and why they're different in these places
+
+storyboard of figures to tell story
+how to explain from first principles
+
+email update by Wed next week
