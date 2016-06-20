@@ -70,6 +70,20 @@ results appear to be _mostly_ consistent across null space columns
 
 # Summary
 
+I start about by explaining the ways things have changed since the abstract: Cloud becomes one of the best just by scoring appropriately (i.e., binning by thetaActuals and not by thetas), OR by using IME (in which case cloud-1 is better than cloud-200).
+
+Steve is initially concerned that 'cloud-1' needs a new interpretation, but we didn't settle on anything--seems similar to cloud-200 just with a smaller sample size.
+
+We discuss IME, whether we need to cross-validate. But IME isn't really changing the orderings much anyway so probably not.
+
+We talk about how interesting it is that adding IME seems to make cloud-1 so much better, but it doesn't really affect the other hyps. Just by rotating the space...?
+
+We go through cartoons of hyps just to refresh.
+
+Finally, I ask if there are any blockers to beginning to write a paper. Byron says we should start writing; specifically, let's brainstorm a storyboard of figures to tell the story. Need to explore how to explain this project and results from first principles. Keep mechanism discussion in the Discussion. Potentially submit to Nature Neuro or Neuron.
+
+Steve gone for next two weeks. Byron out next Wednesday. Email update by Wed next week.
+
 ## To do
 
 __IME:__
@@ -86,7 +100,3 @@ __look into places where hyps make different predictions__
 - does one do consistently better than the other?
 - or just focus on how and why they're different in these places
 
-storyboard of figures to tell story
-how to explain from first principles
-
-email update by Wed next week
