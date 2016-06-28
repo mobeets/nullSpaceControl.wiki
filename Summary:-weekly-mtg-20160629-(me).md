@@ -1,7 +1,31 @@
 # Prep
 
 Overview:
-1. Why habitual fails: null and row space means move together
+
+1. The best sampling hypothesis
+2. Why habitual fails: null and row space means move together
+3. Properties of cloud samples
+
+## The best sampling hypothesis
+
+Issues: [#197](https://github.com/mobeets/nullSpaceControl/issues/197)
+
+so for each pt in perturbation, i sample the nearest pt in intuitive in terms of a) null space [red] and b) row space [blue; i.e., "cloud" hypothesis].
+
+the mean errors for these two methods are below.
+note that the red is thus the best sampling hypothesis possible among hypotheses that don't alter null space activity (i.e., unconstrained, habitual, pruning, cloud, and mean shift, but not volitional)
+
+![v4](https://cloud.githubusercontent.com/assets/1677179/16273793/0ce89d18-3871-11e6-8aa9-36a62390be36.png)
+
+can add in a few others as well:
+
+best-sample: pick closest intuitive pt in terms of null space
+best-habitual: same as best-sample, but only consider pts within 30deg of thetas
+best-habitual-inv: same as best-sample, but only consider pts NOT within 45deg of thetas; kinda like best cloud
+
+note: the "s" at the end of "cloud-1s" and "pruning-1s" just means i used a (quicker) simpler implementation of the normal hyps.
+
+![all](https://cloud.githubusercontent.com/assets/1677179/16310579/1550db08-393b-11e6-8f04-01226a4a0ae8.png)
 
 
 ## Why habitual fails: null and row space means move together
@@ -19,3 +43,15 @@ note that this is changes in mean ROW SPACE activity predicting changes in mean 
 
 ![screen shot 2016-06-21 at 5 25 30 pm](https://cloud.githubusercontent.com/assets/1677179/16246892/38536600-37d5-11e6-9bda-1da11bbea090.png)
 
+## Properties of cloud samples: not too close
+
+Issues: [#201](https://github.com/mobeets/nullSpaceControl/issues/201)
+
+cloud takes the closest pts in row space, but sometimes the closest pt is further on some timepoints than others.
+
+turns out that the further that pt is, the better it does at predicting the mean?
+below, performance of cloud (orange) compared to hyp picking closest in null space (blue), compared to cloud using pts whose distance is in various percentiles of the total distances.
+
+so for each cloud prediction, there's some distance that that pt had in row space from the current pt we're trying to predict. take this distribution and only keep the 1-33rd percentile, 33-66th percentile, etc.
+
+![v7](https://cloud.githubusercontent.com/assets/1677179/16282750/145a7ba8-3898-11e6-8c68-bb44210aef04.png)
