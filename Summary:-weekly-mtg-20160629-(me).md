@@ -27,7 +27,7 @@ this corresponds roughly to the mean error for the habitual hypothesis.
 
 note that this is changes in mean ROW SPACE activity predicting changes in mean NULL SPACE
 
-![20120601v2](https://cloud.githubusercontent.com/assets/1677179/16272476/ed755c96-386b-11e6-9bff-ddbb9d8fe230.png)
+![screen shot 2016-06-28 at 10 03 31 am](https://cloud.githubusercontent.com/assets/1677179/16418393/9de9ca3a-3d17-11e6-9983-a7d60aab202a.png)
 
 ![screen shot 2016-06-21 at 5 25 30 pm](https://cloud.githubusercontent.com/assets/1677179/16246892/38536600-37d5-11e6-9bda-1da11bbea090.png)
 
