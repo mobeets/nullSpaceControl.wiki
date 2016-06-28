@@ -6,8 +6,11 @@ Overview:
 2. Why habitual fails: null and row space means move together
 3. Properties of cloud samples
 4. The best sampling hypothesis
+5. Fitting hypotheses in reverse (from perturbation to intuitive)
 
 ## Pruning: it's not about similar sensory conditions
+
+Issues: [#202](https://github.com/mobeets/nullSpaceControl/issues/202)
 
 inverse-pruning is like cloud only you _can't_ sample any points in the same thetaGrp (i also tried excluding pts where thetas is within 45 deg of current theta). turns out this hypothesis does as good or better than normal pruning. and in fact, inverse-pruning's mean errors by kinematics resemble cloud more closely than they do pruning. this suggests the reason cloud is good has nothing to do with sensory conditions (thetas). moreover, it suggests that pruning is not an improvement over habitual due to it "taking the best of habitual and cloud".
 ![avg](https://cloud.githubusercontent.com/assets/1677179/16282767/25c80d60-3898-11e6-879a-ef3f6e886f29.png)
@@ -62,3 +65,16 @@ note: the "s" at the end of "cloud-1s" and "pruning-1s" just means i used a (qui
 
 ![all](https://cloud.githubusercontent.com/assets/1677179/16310579/1550db08-393b-11e6-8f04-01226a4a0ae8.png)
 
+## Fitting hypotheses in reverse (from perturbation to intuitive)
+
+Issues: [#208](https://github.com/mobeets/nullSpaceControl/issues/208)
+
+They're basically the same!
+
+Using perturbation to predict intuitive:
+
+![avg](https://cloud.githubusercontent.com/assets/1677179/16308652/dda102ac-3933-11e6-9dba-90b60629bb29.png)
+
+Normal direction:
+
+![means](https://cloud.githubusercontent.com/assets/1677179/16308902/c8cbe346-3934-11e6-8ae4-1720dc8b1bf3.png)
