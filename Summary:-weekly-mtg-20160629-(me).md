@@ -7,6 +7,7 @@ Overview:
 3. Properties of cloud samples
 4. The best sampling hypothesis
 5. Fitting hypotheses in reverse (from perturbation to intuitive)
+6. Question: What good is pruning?
 
 ## Pruning: it's not about similar sensory conditions
 
@@ -78,3 +79,13 @@ Using perturbation to predict intuitive:
 Normal direction:
 
 ![means](https://cloud.githubusercontent.com/assets/1677179/16308902/c8cbe346-3934-11e6-8ae4-1720dc8b1bf3.png)
+
+## Question: What good is pruning?
+
+Issues: [#195](https://github.com/mobeets/nullSpaceControl/issues/195)
+
+note how pruning basically blends cloud and habitual in terms of errors, with pruning usually looking mostly like cloud. (this is clearest for 20120601.)
+so pruning might not be adding much actually. in fact, it never beats cloud, so do we even need to consider it any more?
+
+![screen shot 2016-06-21 at 3 43 24 pm](https://cloud.githubusercontent.com/assets/1677179/16244884/32ceb17a-37cc-11e6-8234-7d33cb772c19.png)
+
