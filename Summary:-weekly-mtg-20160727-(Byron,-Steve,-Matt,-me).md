@@ -1,0 +1,17 @@
+### Hypotheses
+
+#### Minimal energy
+
+* note: Strick's paper is on long-term learning, and in their paper, they find that firing rates stay the same but metabolic use goes down...this may actually be support for a habitual result, where habitual patterns of activation require low metabolic use
+
+#### Unconstrained
+
+* new name: __Uncontrolled__
+* note: the "uncontrolled manifold concept," as used in Todorov's minimal intervention paper, calculates variability during a hold period and shows that there is less variability (i.e., noise) in the output-potent space than in the output-null space. "The minimal intervention principle...states that task-irrelevant deviations from the average behavior should be left uncorrected to maximize performance." Isn't the "average behavior" here then movement for a given target? This is why I see this as a habitual prediction. Key to our Uncontrolled hypotheses is that null space activity has no kinematic dependence. Is this just a motivatingly-impoverished hypothesis meant to highlight the importance of the null space activity being task-dependent?
+
+#### Habitual/Cloud
+
+* references: theory of neuronal group selection (Sporns & Edelman), minimal intervention (Todorov), "good enough" control (de Rugy, Loeb, Carroll)
+* new name: Habitual --> __Minimal Intervention__
+* new name: Cloud __Reassociation__
+
