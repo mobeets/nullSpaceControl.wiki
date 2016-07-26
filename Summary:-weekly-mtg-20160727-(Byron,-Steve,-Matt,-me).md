@@ -13,5 +13,5 @@
 
 * references: theory of neuronal group selection (Sporns & Edelman), minimal intervention (Todorov), "good enough" control (de Rugy, Loeb, Carroll)
 * new name: Habitual --> __Minimal Intervention__
-* new name: Cloud __Reassociation__
+* new name: Cloud --> __Reassociation__
 
