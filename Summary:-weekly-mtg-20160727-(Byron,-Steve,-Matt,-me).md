@@ -1,3 +1,9 @@
+### To discuss
+
+1. PNC talk: who's the third person? And pick a date.
+2. Discuss figures
+3. Discuss hypotheses (especially motivation for Unconstrained)
+
 ### Hypotheses
 
 #### Minimal energy
