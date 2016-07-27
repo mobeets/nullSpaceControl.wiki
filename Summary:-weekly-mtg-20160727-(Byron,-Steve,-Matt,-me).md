@@ -7,6 +7,7 @@
 #### Unconstrained
 
 * new name: __Uncontrolled__
+* question: what theories might predict no dependence of null space on row space? does this even make sense?
 * note: this is not the "minimal intervention" hypothesis, because that is about deviations from average behavior relative to a fixed goal (i.e., a fixed target location).
 
 #### Habitual/Cloud
