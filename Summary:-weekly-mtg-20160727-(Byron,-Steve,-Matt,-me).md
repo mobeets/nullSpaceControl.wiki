@@ -8,6 +8,8 @@
 
 * new name: __Uncontrolled__
 * note: the "uncontrolled manifold concept," as used in Todorov's minimal intervention paper, calculates variability during a hold period and shows that there is less variability (i.e., noise) in the output-potent space than in the output-null space. "The minimal intervention principle...states that task-irrelevant deviations from the average behavior should be left uncorrected to maximize performance." Isn't the "average behavior" here then movement for a given target? This is why I see this as a habitual prediction. Key to our Uncontrolled hypotheses is that null space activity has no kinematic dependence. Is this just a motivatingly-impoverished hypothesis meant to highlight the importance of the null space activity being task-dependent?
+* or, does a "task-irrelevant deviation" just mean a change in your average behavior that doesn't have a different value under your objective--which could be, say, speed, or endpoint variance?
+* in any case, "average behavior" must be for a fixed end goal, which is in this case a fixed target location.
 
 #### Habitual/Cloud
 
