@@ -1,4 +1,74 @@
-### To discuss
+### Summary
+
+illustrative example
+connect to muscles at all? we go straight from neurons to movement
+- i.e., why is the answer to our illustrative example question (i.e., square vs. circle) important?
+
+Why is answering this question important?
+And how does our answer connect to past literature?
+
+Past literature
+- Todorov
+- Loeb
+- Diedrickson (two hands to control single cursor, how to distribute action across two hands)
+- Kaufman
+- Wolpert? Fagg and Bartot?
+
+Fig 1B: add output-null axis
+
+Uncontrolled:
+- which view? keep in spikes view
+- are we implementing this right? not obeying non-negative constraints
+    - for a given latent prediction, check if there's any spike value that could generate that value; throw out otherwise
+
+Baseline and Uncontrolled are two extreme ends of the spectrum:
+- Baseline/Minimum = small variance
+- Unconstrained = huge variance filling the space (this is a very strong interpretation, that errors will fill this space)
+
+
+Fig 1D: call this "new", not "learned"
+Fig 1E: return to white, where you don't color in the full green ellipse
+
+
+Need to account for non-physiological predictions
+- talk to Matt about linear program to find if latent value is generatable without negative firing or too large firing
+- Steve: bound all spikes with 0 and, e.g., 100 spikes
+
+
+NEW APPROACH:
+
+1. Fig1:
+    a. cur Fig1A
+    b. old Fig1A (i.e., A is human and B is monkey)
+2. Fig2 (1x4):
+    a. cartoon spike space
+    B,C,D: Minimum, Baseline, Unconstrained
+3. Fig3: predictions/evaluation
+    a. old Fig1C
+    b. the concept, not the details
+4. Fig4: results
+
+NEW FIGS:
+- task: 
+- prediction
+- evaluation
+
+Write as if methods comes after results
+
+email analysis of prev-row dims
+
+
+Non-ML:
+- Aaron?
+- Geoff OR Cosma
+- Rob Kass
+
+- send blurb of what I'm interested in
+    - five sentences or less
+    - or attach SfN abstract
+    - cc: Byron and Steve
+
+### Planned
 
 1. PNC talk: who's the third person? And pick a date.
 2. Discuss figures
