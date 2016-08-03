@@ -39,7 +39,7 @@ for each date (rows), here's the percentage is says are invalid:
 true     hab   cld   unc   base   min*
     12    12     6    22     4   100
     13    17    16    17     0   100
-     0     2     1     2     0    97
-     1     3     2     5     0   100
-     8    11     8    12     0   100
+     0     2     1     2     0    100
+     1     3     2     5     0   81
+     8    11     8    12     0   72
 ```
