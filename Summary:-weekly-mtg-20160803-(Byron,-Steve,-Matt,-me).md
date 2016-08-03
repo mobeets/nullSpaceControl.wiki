@@ -31,7 +31,8 @@ blue is jeffy, red is lincoln
 
 ### valid spiking
 
-latent is valid if the mean spikes from the generative model are within 0 spikes and ~40 spikes.
+every latent in hypotheses is valid if this means that there exists a spike that would produce that latent.
+so say a latent is valid if the mean spikes from the generative model are within 0 spikes and ~40 spikes.
 
 for each date (rows), here's the percentage is says are invalid:
 ```
