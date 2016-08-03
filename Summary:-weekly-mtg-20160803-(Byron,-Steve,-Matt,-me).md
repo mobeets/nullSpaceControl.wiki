@@ -3,8 +3,6 @@
 * learning trend
 * irrelevant/relevant
 * valid spiking
-* minimum firing hypothesis
-
 
 -----
 
@@ -44,5 +42,3 @@ true     hab   cld   unc   base   min*
      1     3     2     5     0   100
      8    11     8    12     0   100
 ```
-
-### minimum firing hypothesis
