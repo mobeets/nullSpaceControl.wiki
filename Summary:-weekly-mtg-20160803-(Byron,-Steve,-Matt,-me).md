@@ -9,6 +9,17 @@
 -----
 
 ### learning trend
+
+![screen shot 2016-08-01 at 10 32 32 am](https://cloud.githubusercontent.com/assets/1677179/17297322/4500ed50-57d3-11e6-8399-5c8a45380cdd.png)
+
+CLOUD:
+
+![screen shot 2016-08-01 at 10 02 39 am](https://cloud.githubusercontent.com/assets/1677179/17296394/1b7e4cd8-57cf-11e6-9ef8-d4ed1401db49.png)
+
+HABITUAL:
+
+![screen shot 2016-08-01 at 10 03 10 am](https://cloud.githubusercontent.com/assets/1677179/17296420/3a955012-57cf-11e6-96f0-66a5e664ec2c.png)
+
 ### irrelevant/relevant
 
 blue is jeffy, red is lincoln
