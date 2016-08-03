@@ -43,3 +43,13 @@ true     hab   cld   unc   base   min*
      1     3     2     5     0   81
      8    11     8    12     0   72
 ```
+
+If instead I use empirical min and max bounds from intuitive block...
+```
+true     hab   cld   unc   base   min*
+     3    12     3    25     0   100
+     4    11     4    18     0   100
+     1     6     2    12     0   100
+     9    20     6    28     0   100
+     5    20     5    33     0   100
+```
