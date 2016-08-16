@@ -1,6 +1,7 @@
 ### To discuss
 
 * proposal: Jump straight to sampling based hypotheses. Cartoons still work as a guide, but we just implement them by using actually observed latent values on a held-out set.
+* how to illustrate habitual
 * rotation hypothesis
 
 ### Discussed
