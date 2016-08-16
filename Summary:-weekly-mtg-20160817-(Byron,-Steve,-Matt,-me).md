@@ -1,5 +1,12 @@
 ### To discuss
 
+* proposal: Jump straight to sampling based hypotheses. Cartoons still work as a guide, but we just implement them by using actually observed latent values on a held-out set.
+
+### Discussed
+
+### Extra
+
+
 #### Hypotheses
 
 First approach is pure equation-based. Either small variance (minimal energy), or variance filling the allowable space (uncontrolled).
@@ -20,6 +27,3 @@ C. Learning-focused
    * Cloud (yoking)
    * Uncontrolled (no yoking)
    * Habitual (no yoking)
-
-### Discussed
-
