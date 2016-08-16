@@ -1,0 +1,25 @@
+### To discuss
+
+#### Hypotheses
+
+First approach is pure equation-based. Either small variance (minimal energy), or variance filling the allowable space (uncontrolled).
+
+A. Equation-based
+   * Minimal/baseline energy
+   * Uncontrolled
+
+But maybe there's some allowable range of null space activity, and so we want to sample observed activity for it. So we split up the trials into train and test, and then for each timepoint we reproduce the observed row space activity. The uncontrolled hypothesis then says null and row have nothing to do with one another as long as the total activity is in within physiological ranges. The minimal energy hypotheses says that, given the produced row space value, null space activity is chosen so as to produce the final value closest to minimal energy use.
+
+B. Sampling-based
+   * Minimal/baseline energy
+   * Uncontrolled
+
+But then both of these fail. So maybe there's some empirical structure to activity. The question is then how is it adjusted after learning a new mapping. One approach says nothing at all changes (cloud). The other says corrections are made depending on context (cursor-target angle), and then only in the row-space, which are the minimally-required directions (habitual).
+
+C. Learning-focused
+   * Cloud (yoking)
+   * Uncontrolled (no yoking)
+   * Habitual (no yoking)
+
+### Discussed
+
