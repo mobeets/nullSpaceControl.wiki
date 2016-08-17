@@ -1,6 +1,6 @@
 ## To discuss
 
-* lack of Lincoln sessions...
+* lack of Lincoln sessions... (18 vs 4)
 * __uncontrolled uniform hypothesis__: uniform distribution between `min(Y1*NB2), max(Y1*NB2)`, as long as the spike count is valid
 * __minimal energy sampling hypothesis__: given `Y2(t,:)`, pick `Y1*(NB2*NB2')` such that the final spike count is nearest the minimal energy point, as long as the spike count is valid
 * proposal: Only present sampling-based hypotheses. Cartoons still work as a guide, but we just implement them by using actually observed latent values on a held-out set.
