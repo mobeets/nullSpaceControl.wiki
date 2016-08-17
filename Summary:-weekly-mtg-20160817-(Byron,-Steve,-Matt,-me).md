@@ -1,4 +1,4 @@
-### To discuss
+## To discuss
 
 * __uncontrolled uniform hypothesis__: uniform distribution between `min(Y1*NB2), max(Y1*NB2)`, as long as the spike count is valid
 * __minimal energy sampling hypothesis__: given `Y2(t,:)`, pick `Y1*(NB2*NB2')` such that the final spike count is nearest the minimal energy point, as long as the spike count is valid
@@ -6,12 +6,20 @@
 * how to illustrate habitual
 * rotation hypothesis
 
-### Discussed
+### New hyps results
 
-### Extra
+Equation-based
+![screen shot 2016-08-17 at 11 18 58 am](https://cloud.githubusercontent.com/assets/1677179/17742039/7bcc9136-646c-11e6-949d-a3f9dc2224a2.png)
+
+Sampling-based
+![screen shot 2016-08-17 at 11 18 38 am](https://cloud.githubusercontent.com/assets/1677179/17742040/7be5f96e-646c-11e6-82da-ad6c12f2597f.png)
+
+## Discussed
+
+## Extra
 
 
-#### Hypotheses
+### Hypotheses
 
 First approach is pure equation-based. Either small variance (minimal energy), or variance filling the allowable space (uncontrolled).
 
