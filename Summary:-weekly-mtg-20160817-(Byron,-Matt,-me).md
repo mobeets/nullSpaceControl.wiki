@@ -17,9 +17,32 @@ Sampling-based
 
 ## Discussed
 
+
+sampling-based minimal energy and uncontrolled go at the very end--maybe even just in supplementary
+- like look, even if you make these more sampling-based, the story doesn't change
+
+last bar plot figure should be more of a summary
+- but still summarize across sessions
+- normalize to tallest bar? normalize from 0 to 1?
+    - that will allow you to average across data sets (with error bars)
+
+try patrick's learning (doesn't have to match exactly, just in spirit)
+- otherwise: trial length -> acquisition time
+- this should hopefully fix the fact that lincoln's 
+
+IME
+- compare blue in pert to red in int
+    - if it's not the same or lower, note by what percent it went towards red in int vs red in pert
+- also by how much the ime reduced the error compared to the red in pert
+- and some way of summarizing this for each sesssion
+
+arrangement of results fig
+- find some way of comparing all three panels, making it clear how they're connected
+- maybe return to earlier version where you just have panels A and C, horizontally aligned, with highlighting to show connections
+    - panel B could just be supplementary
+
+
 ## Extra
-
-
 ### Hypotheses
 
 First approach is pure equation-based. Either small variance (minimal energy), or variance filling the allowable space (uncontrolled).
