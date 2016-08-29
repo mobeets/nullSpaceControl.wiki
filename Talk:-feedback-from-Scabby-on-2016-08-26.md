@@ -5,6 +5,8 @@ To do:
 - Why does minimal firing hyp show tuning?
 
 Slides to do:
+- Slow down on the point that we're finding cursor velocity angle on each timestep
+- Introduce output-null histogram with "activity level" or "firing rate" or something as xlabel--make sure people understand this slide before showing full 6x6 grid of histograms
 - Ticks, labels, and units on all axes
 - Minimal intervention: maybe show the new blob
 - More detail on covariance error for Rob in PNC talk
