@@ -24,7 +24,7 @@ Here's the problem:
 
 Let `B` be the FA plane, orthogonal or not.
 
-Then `B*RB` and `B*NB` are not orthogonal, though `RB` and `NB` are not.
+Then `B*RB` and `B*NB` are not orthogonal, though `RB` and `NB` are orthogonal.
 Okay, so let's make `B` orthogonal.
 But then `RBs` and `B*RB` are no longer the same space.
 
