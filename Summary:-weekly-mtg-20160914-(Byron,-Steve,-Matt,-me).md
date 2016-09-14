@@ -20,4 +20,12 @@
 
 Basically, FA shrinks towards zero in latent space, but if we remove all null space activity before hand, then the values in those dimensions are already zero. so shrinking overall data towards zero won't suddenly make those values non-zero
 
+Here's the problem:
+
+Let `B` be the FA plane, orthogonal or not.
+
+Then `B*RB` and `B*NB` are not orthogonal, though `RB` and `NB` are not.
+Okay, so let's make `B` orthogonal.
+But then `RBs` and `B*RB` are no longer the same space.
+
 
