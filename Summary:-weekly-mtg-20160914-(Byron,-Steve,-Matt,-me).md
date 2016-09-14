@@ -29,3 +29,21 @@ Okay, so let's make `B` orthogonal.
 But then `RBs` and `B*RB` are no longer the same space.
 
 
+## Discussed
+
+compute distances in latents and distances in spikes with the minimum firing rate
+make sure these distances are highly correlated
+
+new minimal firing:
+- min | Lz |
+- among all the pts in latent space that satisfy the behavioral constraint (cursor kinematics), find the one closest to the origin in spike space
+
+
+slides:
+- preserve bin wheels
+- first show one dim
+    - then show all
+    - then show first hyp and immediately direct attention to first col
+        - physically stand in front of other columns
+- uncontrolled-uniform and uncontrolled-empirical
+
