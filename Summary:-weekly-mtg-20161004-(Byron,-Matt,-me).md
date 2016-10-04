@@ -1,0 +1,2 @@
+- went over outline of Results
+- discussed SSS: need to find a ratio where > 1 is unc, < 1 is baseline/min, and ~1 is cloud and hab.
