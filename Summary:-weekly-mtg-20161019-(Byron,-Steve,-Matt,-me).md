@@ -8,6 +8,12 @@
 
 ### Minimum energy as factors, with noise
 
+Spike version:
+1. Find spikes with minimum norm such that latent kinematics are satisfied.
+2. Add gaussian spiking noise using spikeCountStd.
+3. Convert to latents (will satisfy latent row space values by design.)
+
+Latent version:
 1. Find latents meeting cursor velocity while minimizing norm of null space value.
 2. Subject to min and max total factor activity (using held out data).
 3. Spiking noise: generate under factor analysis model (i.e., gaussian noise), then infer latents.
