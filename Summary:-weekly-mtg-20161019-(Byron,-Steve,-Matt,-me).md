@@ -2,6 +2,8 @@
 
 ### SSS
 
+![screen shot 2016-10-19 at 10 28 15 am](https://cloud.githubusercontent.com/assets/1677179/19522892/c599a30c-95e6-11e6-8dcb-e6ea0bbe7b77.png)
+
 ### Nelson's data
 
 ### Minimum energy as factors, with noise
