@@ -1,3 +1,24 @@
+## Discussed
+
+* SSS: looks good; use 8 directions to include nelson
+* need consistent/objective metric for behavioral asymptote
+* find paper by Diedrichsen
+
+for next week:
+
+- fit with new inclusion metric: does it change results?
+- writing: fit more reference-material perspectives into Intro
+- writing: add in SSS to the end: "because most activity might be null in both mappings, we don't want our results dominated by this activity. so we focus on this subspace"
+- look into submitting to cosyne (finish wed before friday before deadline for sharing with scabby)
+
+progress metric:
+
+1. progress under last 100 trials of intuitive through perturbation
+2. (non-overlapping?) variance in perturbation
+3. threshold variance (some multiple of the variance under intuitive?)
+4. pick section with best mean, compare it (t-test) to intuitive activity, then 
+
+
 ## To discuss
 
 ### SSS
