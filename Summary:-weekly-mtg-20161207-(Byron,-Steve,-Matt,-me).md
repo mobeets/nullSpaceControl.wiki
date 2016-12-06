@@ -5,6 +5,7 @@ To discuss:
 - text: "muscle-inspired" vs. "energy hypotheses"; "hypotheses in multiple tasks" vs. "task-transfer hypotheses"
 - marginal distribution error metric
 - supplemental figures
+- Fig 4: put behavior in supplement; describe IME after showing results?
 
 Tiny things:
 
