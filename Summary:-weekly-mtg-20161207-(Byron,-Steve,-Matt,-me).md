@@ -1,7 +1,8 @@
 To discuss:
 
 - title: _Predicting neural activity in_ [behaviorally OR task] [irrelevant OR equivalent] _dimensions_
-- in text: task-equivalent vs. output-null
+- text: task-equivalent vs. output-null
+- text: "muscle-inspired" vs. "energy hypotheses"; "hypotheses in multiple tasks" vs. "task-transfer hypotheses"
 - marginal distribution error metric
 - supplemental figures
 
