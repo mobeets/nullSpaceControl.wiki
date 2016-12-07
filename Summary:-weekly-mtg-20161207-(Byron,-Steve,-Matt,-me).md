@@ -6,6 +6,7 @@ To discuss:
 - marginal distribution error metric
 - supplemental figures
 - Fig 4: put behavior in supplement; describe IME after showing results?
+- SSS: error bars; why cloud a slight expansion?
 
 Tiny things:
 
