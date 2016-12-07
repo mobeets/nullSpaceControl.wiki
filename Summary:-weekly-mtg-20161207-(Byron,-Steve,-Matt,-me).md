@@ -1,4 +1,4 @@
-Discussed:
+## Discussed:
 
 
 histogram overlap
@@ -43,7 +43,7 @@ NDSEG:
 - also, make sure there are two sentences of "deep dives" in third para
     - as opposed to just high-level
 
-To discuss:
+## To discuss:
 
 - title: _Predicting neural activity in_ [behaviorally OR task] [irrelevant OR equivalent] _dimensions_
 - text: task-equivalent vs. output-null
