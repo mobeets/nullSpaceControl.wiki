@@ -1,4 +1,4 @@
-To discuss:
+Discussed:
 
 - number of times Cloud samples points (vs. Cloud-200, e.g.)
 - intuitive data in perturbation; Cloud preserves distribution (not just support)
