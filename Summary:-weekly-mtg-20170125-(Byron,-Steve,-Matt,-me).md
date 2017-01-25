@@ -1,9 +1,9 @@
 
 our hyps are just _inspired_ by muscle hyps
-    - that's why it's hard to connect to previous work
-    - so be careful about "so this is different than what was seen with muscles"
-	- especially since people think it's the main point/motivation of our paper
-	- need to word any statements like this carefully, because it is helpful
+- that's why it's hard to connect to previous work
+- so be careful about "so this is different than what was seen with muscles"
+    - especially since people think it's the main point/motivation of our paper
+    - need to word any statements like this carefully, because it is helpful
 
 - rename hyps
 - energy is tricky; need to say "when we say energy here, we mean..."
