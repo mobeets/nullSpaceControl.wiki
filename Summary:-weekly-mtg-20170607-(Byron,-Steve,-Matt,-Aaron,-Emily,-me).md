@@ -6,6 +6,7 @@
 
 To do:
 
+* use factor version of minimal firing, because the spike version is intractable, and what's it matter anyway
 * IME in main text
 * flesh out discussion
 * send manuscript to all authors! (expect 10-14 days)
