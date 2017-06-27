@@ -42,11 +42,11 @@ Results outline:
 	- ...
 
 Results:
-	- Goal: reduce to 1/2 to 2/3 size
-	- e.g., the 88 part is unnecessary since our first step is to do FA, then we just get 8
-	- keep IME here
-	- "For this visualization..." --> move to caption, and also bring up for Unc hyp
-	- little mini sentence at end of results to refer to S2, S3, S4
+- Goal: reduce to 1/2 to 2/3 size
+- e.g., the 88 part is unnecessary since our first step is to do FA, then we just get 8
+- keep IME here
+- "For this visualization..." --> move to caption, and also bring up for Unc hyp
+- little mini sentence at end of results to refer to S2, S3, S4
 
 To do:
 - SSS: why it's not agreeing with minimal energy
